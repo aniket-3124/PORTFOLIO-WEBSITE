@@ -1,6 +1,6 @@
 import React from 'react';
-import { ArrowUpRight } from 'lucide-react';
 import { portfolioData, PortfolioItem } from '../data/portfolioData';
+import { FlippableProjectCard } from './FlippableProjectCard';
 
 interface WorkSectionMiscProps {
   onSelectProject: (item: PortfolioItem) => void;
@@ -36,52 +36,15 @@ export const WorkSectionMisc: React.FC<WorkSectionMiscProps> = ({ onSelectProjec
       </div>
 
       {/* Editorial 8-Item Gallery Grid with Varied Proportions */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
         {items.map((item) => (
-          <article key={item.id} className="group">
-            <button
-              type="button"
-              onClick={() => onSelectProject(item)}
-              className="w-full text-left h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
-            >
-              <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-charcoal/40">
-                <div>
-                  {/* Image container with varied aspect ratios */}
-                  <div className={`${item.aspectRatioClass || 'aspect-square'} overflow-hidden bg-limestone-200 rounded-[2px] relative mb-3.5`}>
-                    <img
-                      src={item.image}
-                      alt={item.alt}
-                      className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
-                      loading="lazy"
-                    />
-                    <span className="absolute top-2 left-2 bg-charcoal/80 text-limestone text-[10px] font-mono px-2 py-0.5 rounded-[2px]">
-                      {item.itemNumber}
-                    </span>
-                  </div>
-
-                  {/* Always-Visible Typography (No Hover Requirement) */}
-                  <div className="px-1 space-y-1.5">
-                    <div className="flex items-center justify-between text-xs text-charcoal-muted">
-                      <span className="text-label text-terracotta text-[11px]">{item.category}</span>
-                      <span className="font-mono text-[11px]">{item.year}</span>
-                    </div>
-                    <h3 className="font-display text-base font-normal text-charcoal tracking-tight group-hover:text-terracotta transition-colors duration-200 flex items-start justify-between">
-                      <span className="line-clamp-2">{item.title}</span>
-                      <ArrowUpRight size={14} className="opacity-0 group-hover:opacity-100 transition-opacity duration-200 text-terracotta shrink-0 ml-1 mt-0.5" />
-                    </h3>
-                    <p className="text-body-sm text-charcoal-light text-xs leading-relaxed line-clamp-2 pt-1">
-                      {item.description}
-                    </p>
-                  </div>
-                </div>
-
-                {/* Bottom Metadata */}
-                <div className="px-1 pt-3 mt-3 border-t border-limestone-200 text-[11px] font-sans text-charcoal-muted">
-                  {item.role}
-                </div>
-              </div>
-            </button>
-          </article>
+          <FlippableProjectCard
+            key={item.id}
+            item={item}
+            onInspectModal={onSelectProject}
+            variant="compact"
+            imageAspectClass={item.aspectRatioClass || 'aspect-square'}
+          />
         ))}
       </div>
     </section>
