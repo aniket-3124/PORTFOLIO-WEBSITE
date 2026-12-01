@@ -1,0 +1,93 @@
+import { useState, useEffect } from 'react';
+import { Navbar } from './components/Navbar';
+import { Hero } from './components/Hero';
+import { WorkSectionOne } from './components/WorkSectionOne';
+import { WorkSectionTwo } from './components/WorkSectionTwo';
+import { WorkSectionMisc } from './components/WorkSectionMisc';
+import { DaylightStudy } from './components/DaylightStudy';
+import { Process } from './components/Process';
+import { About } from './components/About';
+import { ProjectEnquiry } from './components/ProjectEnquiry';
+import { Footer } from './components/Footer';
+import { ProjectModal } from './components/ProjectModal';
+import { PortfolioItem } from './data/portfolioData';
+
+export function App() {
+  const [activeSection, setActiveSection] = useState('home');
+  const [selectedProject, setSelectedProject] = useState<PortfolioItem | null>(null);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const sections = [
+        'home',
+        'featured-one',
+        'featured-two',
+        'miscellaneous',
+        'daylight-study',
+        'process',
+        'about',
+        'contact',
+      ];
+      const scrollPosition = window.scrollY + 140;
+
+      for (let i = sections.length - 1; i >= 0; i--) {
+        const el = document.getElementById(sections[i]);
+        if (el) {
+          const top = el.offsetTop;
+          if (scrollPosition >= top) {
+            setActiveSection(sections[i]);
+            break;
+          }
+        }
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  return (
+    <div className="bg-limestone text-charcoal min-h-screen selection:bg-terracotta selection:text-limestone font-sans">
+      {/* 00: Global Sticky & Accessible Navigation */}
+      <Navbar activeSection={activeSection} />
+
+      <main id="main-content">
+        {/* 01: Hero Section */}
+        <Hero />
+
+        {/* 02: Featured Work — First Project Section (Exactly 4 Works, Tiles 01–04) */}
+        <WorkSectionOne onSelectProject={setSelectedProject} />
+
+        {/* 03: Featured Work — Second Project Section (Exactly 4 Additional Works, Tiles 05–08) */}
+        <WorkSectionTwo onSelectProject={setSelectedProject} />
+
+        {/* 04: Miscellaneous Work — Third Project Section (Exactly 8 Additional Works, Tiles 09–16) */}
+        <WorkSectionMisc onSelectProject={setSelectedProject} />
+
+        {/* Interactive Lighting Study (Inspired by time-of-day experience) */}
+        <DaylightStudy />
+
+        {/* 05: Approach or Process */}
+        <Process />
+
+        {/* 06: About & Qualifications */}
+        <About />
+
+        {/* 07: Contact & Project Enquiry */}
+        <ProjectEnquiry />
+      </main>
+
+      {/* Footer */}
+      <Footer />
+
+      {/* Accessible Case Study / Detail Modal */}
+      <ProjectModal
+        item={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
+    </div>
+  );
+}
+
+export default App;
