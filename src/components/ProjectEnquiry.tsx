@@ -72,7 +72,7 @@ export const ProjectEnquiry: React.FC = () => {
         const data = await response.json().catch(() => null);
         const apiMessage =
           data?.errors?.map((err: { message?: string }) => err.message).filter(Boolean).join(' ') ||
-          'Unable to submit your enquiry right now. Please try again or email aniketgupta@gmail.com directly.';
+          'Unable to submit your enquiry right now. Please try again or email aniketgupta3124@gmail.com directly.';
         setSubmitError(apiMessage);
         return;
       }
@@ -86,7 +86,7 @@ export const ProjectEnquiry: React.FC = () => {
       });
     } catch {
       setSubmitError(
-        'Network error while sending your enquiry. Please check your connection or email aniketgupta@gmail.com directly.'
+        'Network error while sending your enquiry. Please check your connection or email aniketgupta3124@gmail.com directly.'
       );
     } finally {
       setIsSubmitting(false);
@@ -117,10 +117,10 @@ export const ProjectEnquiry: React.FC = () => {
             <div className="pt-2 text-charcoal font-sans text-sm space-y-1">
               <span className="text-label text-charcoal-muted block mb-1">Direct Verified Channels</span>
               <a
-                href="mailto:aniketgupta@gmail.com"
+                href="mailto:aniketgupta3124@gmail.com"
                 className="font-medium hover:text-terracotta transition-colors duration-200 block"
               >
-                aniketgupta@gmail.com
+                aniketgupta3124@gmail.com
               </a>
               <a
                 href="tel:+919123803970"
@@ -310,7 +310,7 @@ export const ProjectEnquiry: React.FC = () => {
                 </button>
 
                 <a
-                  href="mailto:aniketgupta@gmail.com?subject=Project%20Inquiry%20via%20Portfolio"
+                  href="mailto:aniketgupta3124@gmail.com?subject=Project%20Inquiry%20via%20Portfolio"
                   className="inline-flex items-center justify-center h-[52px] px-6 rounded-[2px] border border-charcoal text-charcoal font-sans text-xs uppercase tracking-wider hover:bg-charcoal hover:text-limestone transition-colors duration-200 text-center"
                 >
                   Open in Email Client

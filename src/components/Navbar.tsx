@@ -172,7 +172,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
               Aniket Gupta — Interior Designer & 3D Visualizer
             </div>
             <div className="font-mono text-[11px]">
-              Kolkata, India • aniketgupta@gmail.com
+              Kolkata, India • aniketgupta3124@gmail.com
             </div>
           </div>
         </div>

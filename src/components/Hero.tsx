@@ -68,11 +68,11 @@ export const Hero: React.FC = () => {
             </div>
             <div>
               <span className="block text-label text-charcoal-muted mb-1">Education</span>
-              <span className="font-sans text-sm font-medium">Jadavpur Univ. (GenAI)</span>
+              <span className="font-sans text-sm font-medium">Jadavpur University DMAGAI</span>
             </div>
             <div>
               <span className="block text-label text-charcoal-muted mb-1">Specialization</span>
-              <span className="font-sans text-sm font-medium">3ds Max & Corona</span>
+              <span className="font-sans text-sm font-medium">3ds Max, Corona, V-Ray, Blender, After Effects & Adobe Premiere</span>
             </div>
           </div>
         </div>

@@ -51,6 +51,12 @@ export const Software: React.FC = () => {
       discipline: 'Motion Compositing & Architectural Walkthroughs',
       application: 'Temporal grading, render pass animation compositing, depth-of-field sweeps, and title sequence finishing.',
     },
+    {
+      number: '08',
+      name: 'Adobe Premiere Pro',
+      discipline: 'Video Editing & Walkthrough Assembly',
+      application: 'Sequencing architectural flythrough edits, pacing cuts, sound-ready timeline mastering, and final client reels.',
+    },
   ];
 
   return (

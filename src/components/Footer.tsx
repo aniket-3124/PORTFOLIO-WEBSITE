@@ -53,10 +53,10 @@ export const Footer: React.FC = () => {
               Electronic Mail
             </span>
             <a
-              href="mailto:aniketgupta@gmail.com"
+              href="mailto:aniketgupta3124@gmail.com"
               className="text-sm font-sans text-limestone hover:text-terracotta transition-colors duration-200 block"
             >
-              aniketgupta@gmail.com
+              aniketgupta3124@gmail.com
             </a>
           </div>
 

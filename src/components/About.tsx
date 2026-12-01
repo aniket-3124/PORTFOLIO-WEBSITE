@@ -59,7 +59,7 @@ export const About: React.FC = () => {
                 <Award size={18} className="text-terracotta shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-display text-base font-normal text-charcoal">
-                    Diploma in Multimedia & Animation with GenAI
+                    Diploma in Multimedia & Animation with GenAI (DMAGAI)
                   </h4>
                   <p className="text-xs text-charcoal-muted">
                     Jadavpur University
