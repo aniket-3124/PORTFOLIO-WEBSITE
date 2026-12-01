@@ -44,7 +44,7 @@ export const WorkSectionTwo: React.FC<WorkSectionTwoProps> = ({ onSelectProject 
             onClick={() => onSelectProject(items[0])}
             className="w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
           >
-            <div className="border border-limestone-300 p-4 sm:p-6 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
+            <div className="project-card-press border border-limestone-300 p-4 sm:p-6 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
               <div className="aspect-[21/9] sm:aspect-[16/8] overflow-hidden bg-limestone-200 rounded-[2px] relative mb-6">
                 <img
                   src={items[0].image}
@@ -91,7 +91,7 @@ export const WorkSectionTwo: React.FC<WorkSectionTwoProps> = ({ onSelectProject 
                 onClick={() => onSelectProject(item)}
                 className="w-full text-left h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
               >
-                <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-charcoal/40">
+                <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-charcoal/40">
                   <div>
                     <div className="aspect-[4/3] overflow-hidden bg-limestone-200 rounded-[2px] relative mb-4">
                       <img

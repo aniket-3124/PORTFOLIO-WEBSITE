@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { ArrowRight, CheckCircle2, AlertCircle } from 'lucide-react';
 
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyewqvlj';
+
 export const ProjectEnquiry: React.FC = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -10,6 +12,7 @@ export const ProjectEnquiry: React.FC = () => {
   });
 
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -37,7 +40,7 @@ export const ProjectEnquiry: React.FC = () => {
     return newErrors;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const validationErrors = validate();
     if (Object.keys(validationErrors).length > 0) {
@@ -46,11 +49,34 @@ export const ProjectEnquiry: React.FC = () => {
     }
 
     setErrors({});
+    setSubmitError(null);
     setIsSubmitting(true);
 
-    // Simulate clean dispatch
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          projectType: formData.projectType,
+          message: formData.message.trim(),
+          _subject: `Portfolio Enquiry: ${formData.projectType} — ${formData.name.trim()}`,
+        }),
+      });
+
+      if (!response.ok) {
+        const data = await response.json().catch(() => null);
+        const apiMessage =
+          data?.errors?.map((err: { message?: string }) => err.message).filter(Boolean).join(' ') ||
+          'Unable to submit your enquiry right now. Please try again or email aniketgupta@gmail.com directly.';
+        setSubmitError(apiMessage);
+        return;
+      }
+
       setIsSubmitted(true);
       setFormData({
         name: '',
@@ -58,7 +84,13 @@ export const ProjectEnquiry: React.FC = () => {
         projectType: 'Interior Visualization',
         message: '',
       });
-    }, 600);
+    } catch {
+      setSubmitError(
+        'Network error while sending your enquiry. Please check your connection or email aniketgupta@gmail.com directly.'
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -106,7 +138,7 @@ export const ProjectEnquiry: React.FC = () => {
               </a>
             </div>
             <div className="pt-3 border-t border-limestone-300 text-xs text-charcoal-muted">
-              Estimated response: 24–48 hours (upon confirmation of project scope).
+              Estimated response: 6–8 hours (upon confirmation of project scope).
             </div>
           </div>
         </div>
@@ -124,7 +156,7 @@ export const ProjectEnquiry: React.FC = () => {
                 Enquiry Dispatched
               </h3>
               <p className="text-body text-charcoal-light max-w-[420px]">
-                Thank you for reaching out. I will review your project details and respond within 24 to 48 hours.
+                Thank you for reaching out. I will review your project details and respond within 6–8 hours.
               </p>
               <button
                 type="button"
@@ -135,7 +167,13 @@ export const ProjectEnquiry: React.FC = () => {
               </button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} noValidate className="space-y-6">
+            <form
+              action={FORMSPREE_ENDPOINT}
+              method="POST"
+              onSubmit={handleSubmit}
+              noValidate
+              className="space-y-6"
+            >
               {/* Name Field */}
               <div>
                 <label
@@ -246,7 +284,17 @@ export const ProjectEnquiry: React.FC = () => {
                 )}
               </div>
 
-              {/* Action Buttons & Transmission Note */}
+              {submitError && (
+                <div
+                  role="alert"
+                  className="p-3.5 border border-red-500 bg-red-50/70 rounded-[2px] text-xs text-red-700 flex items-start gap-2 font-sans"
+                >
+                  <AlertCircle size={15} className="shrink-0 mt-0.5" />
+                  <span>{submitError}</span>
+                </div>
+              )}
+
+              {/* Action Buttons */}
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <button
                   type="submit"
@@ -268,10 +316,6 @@ export const ProjectEnquiry: React.FC = () => {
                   Open in Email Client
                 </a>
               </div>
-
-              <p className="text-[11px] text-charcoal-muted font-sans pt-2">
-                * Note: No external backend service is connected. Submissions are processed as a local frontend demonstration. For direct delivery, use the email client action or reach out directly to aniketgupta@gmail.com.
-              </p>
             </form>
           )}
         </div>

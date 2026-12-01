@@ -138,4 +138,18 @@
     text-transform: uppercase;
     letter-spacing: 0.08em;
   }
+
+  /* 360-degree rotation on project cards while pressed */
+  .project-card-press {
+    transform: rotate(0deg);
+    transform-origin: center center;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    button:active .project-card-press,
+    .project-card-press:active {
+      transform: rotate(360deg);
+      transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  }
 }

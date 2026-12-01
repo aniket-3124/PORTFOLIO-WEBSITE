@@ -133,7 +133,7 @@ export const StudioBackground: React.FC = () => {
               </div>
               <div className="flex items-center justify-between">
                 <span className="text-charcoal-muted">Response Time:</span>
-                <span className="font-mono text-charcoal font-medium">Within 24–48 Hours</span>
+                <span className="font-mono text-charcoal font-medium">Within 6–8 Hours</span>
               </div>
             </div>
           </div>

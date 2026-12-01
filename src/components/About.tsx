@@ -121,29 +121,26 @@ export const About: React.FC = () => {
             </div>
           </div>
 
-          {/* Curriculum Vitae Download - Labeled as Draft Template */}
+          {/* Curriculum Vitae Download - Linked to Aniket_CV_.pdf */}
           <div className="p-4 border border-limestone-300 bg-limestone-100 rounded-[2px] flex items-center justify-between">
             <div>
               <span className="text-label text-charcoal font-medium block">
-                Curriculum Vitae (Source Template)
+                Curriculum Vitae (PDF)
               </span>
               <span className="text-xs text-charcoal-muted">
-                Aniket_CV_Template.docx • Draft format
+                Aniket_CV_.pdf • Verified Portfolio CV
               </span>
             </div>
             <a
-              href="/Aniket_CV_Template.docx"
-              download
+              href="/Aniket_CV_.pdf"
+              download="Aniket_Gupta_CV.pdf"
               className="inline-flex items-center space-x-1.5 px-3.5 py-2 bg-charcoal text-limestone text-xs font-sans uppercase tracking-wider rounded-[2px] hover:bg-terracotta transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta"
-              title="Download source CV template"
+              title="Download Aniket Gupta CV (PDF)"
             >
               <Download size={13} />
-              <span>Download Draft</span>
+              <span>Download CV</span>
             </a>
           </div>
-          <p className="text-[11px] text-charcoal-muted font-sans px-1">
-            Note: Source document is marked as template in workspace. Approved final CV will replace this download upon official sign-off.
-          </p>
         </div>
       </div>
     </section>

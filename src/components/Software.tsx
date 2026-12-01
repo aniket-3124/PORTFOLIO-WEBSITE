@@ -17,27 +17,39 @@ export const Software: React.FC = () => {
     },
     {
       number: '02',
+      name: 'Blender',
+      discipline: '3D Modeling, Shading & Procedural Workflows',
+      application: 'Subdivision prop modeling, node-based procedural shaders, UV unwrapping, and real-time look development.',
+    },
+    {
+      number: '03',
+      name: 'V-Ray',
+      discipline: 'Advanced Material Shading & Production Rendering',
+      application: 'Complex layered shaders, PBR textures, subsurface scattering, and high-resolution commercial passes.',
+    },
+    {
+      number: '04',
       name: 'Corona Renderer',
       discipline: 'Photorealistic GI & Light Transport',
       application: 'Physically accurate lighting setups, caustics, architectural daylight simulation, and interactive framing.',
     },
     {
-      number: '03',
-      name: 'Chaos V-Ray',
-      discipline: 'Advanced Material Shading & Production',
-      application: 'Complex layered shaders, PBR textures, subsurface scattering, and high-resolution commercial passes.',
-    },
-    {
-      number: '04',
+      number: '05',
       name: 'Autodesk AutoCAD',
       discipline: 'Architectural Drafting & Spatial Plans',
       application: 'Translating 2D architectural blueprints, elevations, structural plans, and millwork dimensions into 3D space.',
     },
     {
-      number: '05',
+      number: '06',
       name: 'Adobe Photoshop',
       discipline: 'Post-Production & Matte Finishing',
       application: 'Multi-pass render compositing, color grading, material enhancement, and atmospheric depth refinement.',
+    },
+    {
+      number: '07',
+      name: 'Adobe After Effects',
+      discipline: 'Motion Compositing & Architectural Walkthroughs',
+      application: 'Temporal grading, render pass animation compositing, depth-of-field sweeps, and title sequence finishing.',
     },
   ];
 

@@ -44,7 +44,7 @@ export const WorkSectionMisc: React.FC<WorkSectionMiscProps> = ({ onSelectProjec
               onClick={() => onSelectProject(item)}
               className="w-full text-left h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
             >
-              <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-charcoal/40">
+              <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-charcoal/40">
                 <div>
                   {/* Image container with varied aspect ratios */}
                   <div className={`${item.aspectRatioClass || 'aspect-square'} overflow-hidden bg-limestone-200 rounded-[2px] relative mb-3.5`}>

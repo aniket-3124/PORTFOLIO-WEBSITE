@@ -46,7 +46,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
               onClick={() => onSelectProject(items[0])}
               className="w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
             >
-              <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
+              <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
                 <div className="aspect-[16/10] overflow-hidden bg-limestone-200 rounded-[2px] relative mb-4">
                   <img
                     src={items[0].image}
@@ -86,7 +86,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
               onClick={() => onSelectProject(items[1])}
               className="w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
             >
-              <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
+              <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
                 <div className="aspect-[4/5] overflow-hidden bg-limestone-200 rounded-[2px] relative mb-4">
                   <img
                     src={items[1].image}
@@ -129,7 +129,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
               onClick={() => onSelectProject(items[2])}
               className="w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
             >
-              <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
+              <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
                 <div className="aspect-[4/3] overflow-hidden bg-limestone-200 rounded-[2px] relative mb-4">
                   <img
                     src={items[2].image}
@@ -169,7 +169,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
               onClick={() => onSelectProject(items[3])}
               className="w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px]"
             >
-              <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
+              <div className="project-card-press border border-limestone-300 p-3 bg-limestone-100 rounded-[2px] transition-colors duration-200 group-hover:border-charcoal/40">
                 <div className="aspect-[16/9] overflow-hidden bg-limestone-200 rounded-[2px] relative mb-4">
                   <img
                     src={items[3].image}

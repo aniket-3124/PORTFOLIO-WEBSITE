@@ -6,6 +6,7 @@ import { WorkSectionTwo } from './components/WorkSectionTwo';
 import { WorkSectionMisc } from './components/WorkSectionMisc';
 import { DaylightStudy } from './components/DaylightStudy';
 import { Process } from './components/Process';
+import { Software } from './components/Software';
 import { About } from './components/About';
 import { ProjectEnquiry } from './components/ProjectEnquiry';
 import { Footer } from './components/Footer';
@@ -25,6 +26,7 @@ export function App() {
         'miscellaneous',
         'daylight-study',
         'process',
+        'software',
         'about',
         'contact',
       ];
@@ -71,7 +73,10 @@ export function App() {
         {/* 05: Approach or Process */}
         <Process />
 
-        {/* 06: About & Qualifications */}
+        {/* 06: Tools of the Trade */}
+        <Software />
+
+        {/* 07: About & Qualifications */}
         <About />
 
         {/* 07: Contact & Project Enquiry */}
