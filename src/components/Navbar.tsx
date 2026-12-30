@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { portfolioData } from '../data/portfolioData';
 
 interface NavbarProps {
   activeSection: string;
@@ -130,7 +131,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
         >
           <div className="flex items-center justify-between pb-4 border-b border-limestone-200">
             <span className="text-label text-charcoal-muted uppercase">
-              Directory (16 Works Cataloged)
+              Directory ({portfolioData.length} Works Cataloged)
             </span>
             <button
               type="button"

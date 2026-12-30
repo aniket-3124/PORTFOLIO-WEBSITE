@@ -8,6 +8,7 @@ interface WorkSectionMiscProps {
 
 export const WorkSectionMisc: React.FC<WorkSectionMiscProps> = ({ onSelectProject }) => {
   const items = portfolioData.filter((item) => item.section === 'miscellaneous');
+  if (items.length === 0) return null;
 
   return (
     <section

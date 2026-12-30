@@ -8,6 +8,7 @@ interface WorkSectionTwoProps {
 
 export const WorkSectionTwo: React.FC<WorkSectionTwoProps> = ({ onSelectProject }) => {
   const items = portfolioData.filter((item) => item.section === 'featured-2');
+  if (items.length === 0) return null;
 
   return (
     <section

@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { portfolioData } from '../data/portfolioData';
 
 export const Hero: React.FC = () => {
   return (
@@ -64,7 +65,7 @@ export const Hero: React.FC = () => {
           <div className="mt-12 pt-8 border-t border-limestone-300 grid grid-cols-2 sm:grid-cols-3 gap-6 text-charcoal">
             <div>
               <span className="block text-label text-charcoal-muted mb-1">Total Works</span>
-              <span className="font-mono text-sm font-medium">16 Cataloged Works</span>
+              <span className="font-mono text-sm font-medium">{portfolioData.length} Cataloged Works</span>
             </div>
             <div>
               <span className="block text-label text-charcoal-muted mb-1">Education</span>
@@ -82,21 +83,18 @@ export const Hero: React.FC = () => {
           <div className="relative border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
             <div className="aspect-[4/5] overflow-hidden bg-limestone-200 relative rounded-[2px]">
               <img
-                src="/mock-tiles/tile-01.png"
-                alt="Lead project visual — Temporary abstract mock from contact sheet tile 01"
+                src="/renders/interior-5.png"
+                alt="Contemporary lounge interior 3D visualization by Aniket Gupta"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
                 loading="eager"
               />
-              <div className="absolute bottom-2.5 left-2.5 right-2.5 bg-charcoal/90 text-limestone p-2 rounded-[2px] text-[11px] font-sans">
-                <span>Temporary Reference Visual (Tile 01) — Replace with Aniket's real hero render</span>
-              </div>
             </div>
 
             <div className="mt-3 px-1 flex items-center justify-between text-xs text-charcoal-muted">
               <span className="font-display font-medium text-charcoal uppercase tracking-wider">
-                PORTFOLIO SEED 2026
+                INTERIOR VISUALIZATION
               </span>
-              <span className="font-mono text-[11px]">4×4 CONTACT SHEET TILE 01</span>
+              <span className="font-mono text-[11px]">3DS MAX & CORONA</span>
             </div>
           </div>
         </div>
@@ -115,7 +113,7 @@ export const Hero: React.FC = () => {
         </a>
 
         <div className="hidden sm:inline font-mono text-[11px]">
-          16 CATALOGED ITEMS // 3 SECTIONS
+          {portfolioData.length} CATALOGED WORKS // FEATURED COLLECTION
         </div>
       </div>
     </section>
