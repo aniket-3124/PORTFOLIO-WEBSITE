@@ -104,13 +104,10 @@ export const About: React.FC = () => {
           <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
             <div className="aspect-[4/5] overflow-hidden bg-limestone-200 rounded-[2px] relative">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000&auto=format&fit=crop"
-                alt="Portrait placeholder for Aniket Gupta"
-                className="w-full h-full object-cover transition-transform duration-700 hover:scale-[1.02]"
+                src="/profile.png"
+                alt="Aniket Gupta — Interior Designer & 3D Visualizer"
+                className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-[1.02]"
               />
-              <div className="absolute bottom-2.5 left-2.5 right-2.5 bg-charcoal/90 text-limestone text-[11px] font-sans p-2 rounded-[2px]">
-                <strong>Portrait Placeholder:</strong> To be replaced with Aniket’s studio photograph.
-              </div>
             </div>
             <div className="mt-3 px-1 flex items-center justify-between text-xs text-charcoal-muted">
               <span className="font-display font-medium text-charcoal">ANIKET GUPTA</span>
