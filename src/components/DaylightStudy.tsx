@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sun, Sunset, Moon, Sunrise } from 'lucide-react';
+import { Sunrise, Moon } from 'lucide-react';
 
 interface TimeState {
   id: string;
@@ -16,52 +16,32 @@ interface TimeState {
 export const DaylightStudy: React.FC = () => {
   const timeStates: TimeState[] = [
     {
-      id: '08:00',
+      id: 'morning',
       timeLabel: '08:00 AM',
-      name: 'Morning Inflow & Dawn',
-      sunElevation: '+18° East Azimuth',
-      colorTemp: '4800K (Cool Dawn)',
-      primaryLight: 'Corona Physical Sun / Low Angle',
-      description: 'Soft horizontal rays grazing textured travertine walls and creating gentle, elongated shadow falloffs across wide-plank oak flooring.',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop',
+      name: 'Morning Daylight',
+      sunElevation: '+28° East Azimuth',
+      colorTemp: '5400K (Natural Daylight)',
+      primaryLight: 'Ambient Sky & Directional Sun',
+      description:
+        'Crisp morning illumination revealing the white stucco massing, vertical timber cladding, stone driveway paving, and soft architectural shadows across the facade.',
+      image: '/renders/villa-morning.jpg',
       icon: <Sunrise size={16} />,
     },
     {
-      id: '13:00',
-      timeLabel: '01:00 PM',
-      name: 'Solar Midday Zenith',
-      sunElevation: '+68° Overhead Zenith',
-      colorTemp: '6000K (Clean Daylight)',
-      primaryLight: 'Corona Sun & Sky / High Illuminance',
-      description: 'Peak ambient illumination penetrating deep into the floor plate. Crisp, defined shadow geometries highlighting the architectural openings.',
-      image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop',
-      icon: <Sun size={16} />,
-    },
-    {
-      id: '17:30',
-      timeLabel: '05:30 PM',
-      name: 'Golden Hour Dusk',
-      sunElevation: '+08° West Horizon',
-      colorTemp: '3200K (Warm Amber)',
-      primaryLight: 'Low-Horizon Sky / Warm Scattering',
-      description: 'Warm atmospheric amber light washing horizontal interior planes. Material textures gain deep richness as indirect sky tones cool down.',
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1600&auto=format&fit=crop',
-      icon: <Sunset size={16} />,
-    },
-    {
-      id: '21:00',
-      timeLabel: '09:00 PM',
-      name: 'Architectural Evening Scene',
+      id: 'evening',
+      timeLabel: '08:30 PM',
+      name: 'Evening Architectural Scene',
       sunElevation: 'Below Horizon',
-      colorTemp: '2700K (Interior Coves)',
-      primaryLight: 'Photometric IES Downlights & Linear LEDs',
-      description: 'Natural light fades out, revealing the layered artificial lighting scheme: concealed cove lighting, warm wall grazing, and intimate task spots.',
-      image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1600&auto=format&fit=crop',
+      colorTemp: '2700K (Warm Interior & Cove LEDs)',
+      primaryLight: 'Recessed Cove Strip, Carport Downlights & Window Glow',
+      description:
+        'Natural daylight recedes as the exterior lighting rig takes over: warm linear cove lighting along the upper timber soffit, illuminated carport bay, and glowing interior windows.',
+      image: '/renders/villa-evening.png',
       icon: <Moon size={16} />,
     },
   ];
 
-  const [selectedTime, setSelectedTime] = useState<TimeState>(timeStates[2]); // Default: Golden hour
+  const [selectedTime, setSelectedTime] = useState<TimeState>(timeStates[0]);
 
   return (
     <section
@@ -77,15 +57,15 @@ export const DaylightStudy: React.FC = () => {
             </span>
             <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
             <span className="text-label text-charcoal-muted uppercase">
-              Solar & Ambient Light Simulation
+              Morning & Evening Light Study
             </span>
           </div>
           <h2 className="text-display-l font-normal text-charcoal tracking-tight uppercase">
-            A DAY IN THE LIVING PAVILION
+            MORNING TO EVENING TRANSITION
           </h2>
         </div>
         <p className="text-body text-charcoal-light max-w-[460px]">
-          Inspect how physical lighting calculation in Corona Renderer transforms the spatial mood, color temperature, and shadow drama across 24 hours.
+          Compare how natural morning daylight and layered evening architectural lighting transform the same modern villa facade.
         </p>
       </div>
 
@@ -94,13 +74,13 @@ export const DaylightStudy: React.FC = () => {
         {/* Time Selector Navigation Bar */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-limestone-300 gap-4">
           <div className="text-label text-charcoal-muted uppercase">
-            Select Observation Time:
+            Select Lighting Condition:
           </div>
 
           <div
             role="tablist"
-            aria-label="Select daylight study time"
-            className="grid grid-cols-2 sm:grid-cols-4 gap-2 p-1 bg-limestone-200 border border-limestone-300 rounded-[2px]"
+            aria-label="Select morning or evening lighting study"
+            className="grid grid-cols-2 gap-2 p-1 bg-limestone-200 border border-limestone-300 rounded-[2px]"
           >
             {timeStates.map((state) => {
               const isSelected = selectedTime.id === state.id;
@@ -111,7 +91,7 @@ export const DaylightStudy: React.FC = () => {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setSelectedTime(state)}
-                  className={`flex items-center justify-center space-x-2 px-3 py-2 text-xs font-sans font-medium tracking-wider uppercase transition-all duration-200 rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta ${
+                  className={`flex items-center justify-center space-x-2 px-5 py-2.5 text-xs font-sans font-medium tracking-wider uppercase transition-all duration-200 rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta ${
                     isSelected
                       ? 'bg-charcoal text-limestone shadow-none'
                       : 'text-charcoal hover:text-charcoal-light'
@@ -120,7 +100,7 @@ export const DaylightStudy: React.FC = () => {
                   <span className={isSelected ? 'text-terracotta' : 'text-charcoal-muted'}>
                     {state.icon}
                   </span>
-                  <span>{state.name.split(' ')[0]} — {state.id}</span>
+                  <span>{state.id === 'morning' ? 'Morning' : 'Evening'}</span>
                 </button>
               );
             })}
@@ -182,7 +162,7 @@ export const DaylightStudy: React.FC = () => {
               </span>
             </div>
             <div className="col-span-2 pt-2 border-t border-limestone-300 text-[10px] text-charcoal-muted">
-              * Values represent architectural visualization settings & light simulation presets, not physical sensor measurements.
+              * Values represent architectural visualization settings & light simulation presets.
             </div>
           </div>
         </div>
