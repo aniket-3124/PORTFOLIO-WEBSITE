@@ -39,7 +39,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
       {/* Editorial Rhythm */}
       <div className="space-y-16 lg:space-y-24">
         {items.length >= 2 && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <FlippableProjectCard
               item={items[0]}
               onInspectModal={onSelectProject}
@@ -74,7 +74,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
         )}
 
         {items.length >= 4 && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <FlippableProjectCard
               item={items[2]}
               onInspectModal={onSelectProject}

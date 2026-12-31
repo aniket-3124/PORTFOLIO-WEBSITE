@@ -49,14 +49,14 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
 
   return (
     <article
-      className={`flip-card-perspective group h-full ${className}`}
+      className={`flip-card-perspective group self-start h-fit ${className}`}
       onKeyDown={handleKeyDown}
     >
       <div className={`flip-card-inner ${isFlipped ? 'is-flipped' : ''}`}>
         {/* FRONT FACE — Apple Liquid Glass */}
         <div
           aria-hidden={isFlipped}
-          className={`flip-card-face h-full ${isFlipped ? 'pointer-events-none select-none' : ''}`}
+          className={`flip-card-face ${isFlipped ? 'pointer-events-none select-none' : ''}`}
         >
           <button
             ref={frontBtnRef}
@@ -65,10 +65,10 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
             aria-expanded={isFlipped}
             aria-label={`Flip ${item.title} card to read project details`}
             onClick={handleFlipToBack}
-            className="w-full h-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone rounded-[24px] block"
+            className="w-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone rounded-[24px] block"
           >
             <div
-              className={`liquid-glass liquid-glass-interactive rounded-[24px] flex flex-col justify-between h-full ${
+              className={`liquid-glass liquid-glass-interactive rounded-[24px] flex flex-col ${
                 isHero ? 'p-4 sm:p-6' : 'p-3.5'
               }`}
             >

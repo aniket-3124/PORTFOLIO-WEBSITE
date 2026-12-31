@@ -37,7 +37,7 @@ export const WorkSectionMisc: React.FC<WorkSectionMiscProps> = ({ onSelectProjec
       </div>
 
       {/* Editorial 8-Item Gallery Grid with Varied Proportions */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
         {items.map((item) => (
           <FlippableProjectCard
             key={item.id}

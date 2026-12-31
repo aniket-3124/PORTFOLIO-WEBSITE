@@ -46,7 +46,7 @@ export const WorkSectionTwo: React.FC<WorkSectionTwoProps> = ({ onSelectProject 
         />
 
         {/* 3-Column Rhythm for Works 06, 07, 08 */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           {items.slice(1).map((item) => (
             <FlippableProjectCard
               key={item.id}
