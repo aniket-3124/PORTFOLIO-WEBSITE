@@ -9,7 +9,7 @@ export interface PortfolioItem {
   image: string;
   alt: string;
   href?: string;
-  section: 'featured-1' | 'featured-2' | 'miscellaneous';
+  section: 'featured-1' | 'featured-2' | 'miscellaneous' | 'environment';
   aspectRatioClass?: string;
   isMockImage: boolean;
 }
@@ -57,6 +57,21 @@ export const portfolioData: PortfolioItem[] = [
     image: '/renders/building-1.1.png',
     alt: 'Top-down 3D cutaway architectural floor plan render with natural sunlight shadows',
     section: 'featured-1',
+    aspectRatioClass: 'aspect-[16/9]',
+    isMockImage: false,
+  },
+  {
+    id: 'work-04',
+    itemNumber: '04',
+    title: 'Misty Lakeside Forest & Cabin',
+    category: 'Environment Visualization',
+    role: '3D Environment, Foliage Scattering & Atmospheric Fog',
+    year: '2026',
+    description:
+      'Full-environment 3D world building combining dense conifer foliage, volumetric mist, a weathered timber cabin, wildflowers, and calm shoreline water reflections.',
+    image: '/renders/forest-2.png',
+    alt: 'Lakeside forest environment 3D visualization with misty pine trees, weathered wooden cabin, wildflowers, and reflective water',
+    section: 'environment',
     aspectRatioClass: 'aspect-[16/9]',
     isMockImage: false,
   },

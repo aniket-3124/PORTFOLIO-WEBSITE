@@ -1,6 +1,17 @@
 import React from 'react';
+import { portfolioData, PortfolioItem } from '../data/portfolioData';
+import { FlippableProjectCard } from './FlippableProjectCard';
 
-export const EnvironmentVisualization: React.FC = () => {
+interface EnvironmentVisualizationProps {
+  onSelectProject: (item: PortfolioItem) => void;
+}
+
+export const EnvironmentVisualization: React.FC<EnvironmentVisualizationProps> = ({
+  onSelectProject,
+}) => {
+  const items = portfolioData.filter((item) => item.section === 'environment');
+  if (items.length === 0) return null;
+
   return (
     <section
       id="environment-visualization"
@@ -23,41 +34,21 @@ export const EnvironmentVisualization: React.FC = () => {
           </h2>
         </div>
         <p className="text-body text-charcoal-light max-w-[460px]">
-          Full-environment 3D world building combining dense conifer foliage, misty atmospheric depth, weathered timber architecture, and shoreline water reflections.
+          Full-environment 3D world building combining dense conifer foliage, misty atmospheric depth, weathered timber architecture, and shoreline water reflections. Select the card to flip and read details.
         </p>
       </div>
 
-      {/* Main Editorial Showcase */}
-      <div className="border border-limestone-300 bg-limestone-100 p-4 sm:p-6 lg:p-8 rounded-[2px] space-y-6">
-        <div className="relative aspect-[16/9] w-full overflow-hidden bg-limestone-200 rounded-[2px] border border-limestone-300">
-          <img
-            src="/renders/forest-2.png"
-            alt="Lakeside forest environment 3D visualization with misty pine trees, weathered wooden cabin, wildflowers, and reflective water"
-            className="w-full h-full object-cover"
+      {/* Flippable Project Card */}
+      <div className="space-y-12">
+        {items.map((item) => (
+          <FlippableProjectCard
+            key={item.id}
+            item={item}
+            onInspectModal={onSelectProject}
+            variant="hero"
+            imageAspectClass="aspect-[16/9]"
           />
-        </div>
-
-        {/* Metadata Strip */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 pt-2 items-start">
-          <div className="md:col-span-4 space-y-1">
-            <span className="text-label text-charcoal-muted block">Scene Study</span>
-            <p className="font-display text-lg font-medium text-charcoal">
-              Misty Lakeside Forest & Cabin
-            </p>
-          </div>
-          <div className="md:col-span-4 space-y-1">
-            <span className="text-label text-charcoal-muted block">Atmospheric Setup</span>
-            <p className="text-body-sm text-charcoal-light">
-              Overcast diffused sky, volumetric distance fog, and calm shoreline water reflections
-            </p>
-          </div>
-          <div className="md:col-span-4 space-y-1">
-            <span className="text-label text-charcoal-muted block">Craft Focus</span>
-            <p className="text-body-sm text-charcoal-light">
-              Foliage scattering, terrain dressing, weathered material shaders, and natural depth
-            </p>
-          </div>
-        </div>
+        ))}
       </div>
     </section>
   );

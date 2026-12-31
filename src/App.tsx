@@ -73,7 +73,7 @@ export function App() {
         <DaylightStudy />
 
         {/* 06: Environment Visualization */}
-        <EnvironmentVisualization />
+        <EnvironmentVisualization onSelectProject={setSelectedProject} />
 
         {/* 07: Approach or Process */}
         <Process />
