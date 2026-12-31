@@ -96,35 +96,35 @@ export const ProjectEnquiry: React.FC = () => {
   return (
     <section
       id="contact"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone-300"
+      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         {/* Left Column: Editorial Invitation */}
         <div className="lg:col-span-5 space-y-6">
-          <span className="text-label text-terracotta font-medium tracking-wider block">
+          <span className="text-label text-terracotta-subtle font-medium tracking-wider block">
             08 // INITIATE COLLABORATION
           </span>
-          <h2 className="text-display-l font-normal text-charcoal tracking-tight">
+          <h2 className="text-display-l font-normal text-limestone tracking-tight">
             Have a project in mind?
           </h2>
-          <p className="text-body-lg text-charcoal-light font-normal leading-relaxed">
+          <p className="text-body-lg text-limestone-200 font-normal leading-relaxed">
             Let's bring your space to life.
           </p>
-          <div className="pt-6 border-t border-limestone-300 space-y-4">
-            <p className="text-body-sm text-charcoal-muted leading-relaxed">
+          <div className="pt-6 border-t border-limestone/20 space-y-4">
+            <p className="text-body-sm text-limestone-200 leading-relaxed">
               Whether you need AutoCAD blueprints translated into photorealistic 3D imagery, interior material schemes explored, or custom furniture modeled, I'm ready to collaborate.
             </p>
-            <div className="pt-2 text-charcoal font-sans text-sm space-y-1">
-              <span className="text-label text-charcoal-muted block mb-1">Direct Verified Channels</span>
+            <div className="pt-2 text-limestone font-sans text-sm space-y-1">
+              <span className="text-label text-limestone-200 block mb-1">Direct Verified Channels</span>
               <a
                 href="mailto:aniketgupta3124@gmail.com"
-                className="font-medium hover:text-terracotta transition-colors duration-200 block"
+                className="font-medium hover:text-terracotta-subtle transition-colors duration-200 block"
               >
                 aniketgupta3124@gmail.com
               </a>
               <a
                 href="tel:+919123803970"
-                className="font-medium hover:text-terracotta transition-colors duration-200 block"
+                className="font-medium hover:text-terracotta-subtle transition-colors duration-200 block"
               >
                 +91 91238 03970
               </a>
@@ -132,12 +132,12 @@ export const ProjectEnquiry: React.FC = () => {
                 href="https://linkedin.com/in/aniket3124"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium hover:text-terracotta transition-colors duration-200 block text-xs text-charcoal-muted pt-1"
+                className="font-medium hover:text-terracotta-subtle transition-colors duration-200 block text-xs text-limestone-200 pt-1"
               >
                 linkedin.com/in/aniket3124 ↗
               </a>
             </div>
-            <div className="pt-3 border-t border-limestone-300 text-xs text-charcoal-muted">
+            <div className="pt-3 border-t border-limestone/20 text-xs text-limestone-200">
               Estimated response: 6–8 hours (upon confirmation of project scope).
             </div>
           </div>

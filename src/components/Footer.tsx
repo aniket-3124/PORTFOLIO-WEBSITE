@@ -7,12 +7,12 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-charcoal text-limestone pt-20 pb-16 px-5 sm:px-8 lg:px-[60px] border-t border-charcoal-light">
+    <footer className="bg-charcoal/90 text-limestone pt-20 pb-16 px-5 sm:px-8 lg:px-[60px] border-t border-limestone/20">
       <div className="max-w-[1320px] mx-auto">
         {/* Top Tier: Monograph Identification & Back to Top */}
         <div className="flex flex-col md:flex-row md:items-baseline justify-between pb-16 border-b border-charcoal-light/40 gap-8">
           <div>
-            <span className="text-label text-terracotta tracking-wider block mb-2">
+            <span className="text-label text-terracotta-subtle tracking-wider block mb-2">
               PORTFOLIO EDITION 2026
             </span>
             <h2 className="font-display text-4xl lg:text-5xl font-normal tracking-tight text-limestone">

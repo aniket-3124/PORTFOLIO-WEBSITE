@@ -50,59 +50,59 @@ export const Process: React.FC = () => {
   return (
     <section
       id="process"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone-300"
+      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Chapter Marker */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone-300 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
-            <span className="text-label text-terracotta font-medium tracking-wider">
+            <span className="text-label text-terracotta-subtle font-medium tracking-wider">
               05 // EXECUTION PROCESS
             </span>
-            <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
-            <span className="text-label text-charcoal-muted uppercase">
+            <span className="w-8 h-[1px] bg-limestone/30" aria-hidden="true" />
+            <span className="text-label text-limestone-200 uppercase">
               Methodical Workflow
             </span>
           </div>
-          <h2 className="text-display-l font-normal text-charcoal tracking-tight uppercase">
+          <h2 className="text-display-l font-normal text-limestone tracking-tight uppercase">
             FROM BLUEPRINT TO PHOTOREALISM
           </h2>
         </div>
-        <p className="text-body text-charcoal-light max-w-[460px]">
+        <p className="text-body text-limestone-200 max-w-[460px]">
           A structured 5-step collaborative sequence designed to eliminate surprises and ensure every render accurately reflects design intent.
         </p>
       </div>
 
       {/* Numbered Sequence Steps */}
-      <div className="divide-y divide-limestone-300 border-b border-limestone-300">
+      <div className="divide-y divide-limestone/20 border-b border-limestone/20">
         {steps.map((step) => (
           <div
             key={step.number}
-            className="group py-8 lg:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8 items-start transition-colors duration-200 hover:bg-limestone-200/40 px-2 sm:px-4 -mx-2 sm:-mx-4"
+            className="group py-8 lg:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8 items-start transition-colors duration-200 hover:bg-limestone/5 px-2 sm:px-4 -mx-2 sm:-mx-4"
           >
             {/* Number Marker */}
             <div className="md:col-span-2 flex items-baseline space-x-3">
-              <span className="font-display text-2xl font-normal text-terracotta">
+              <span className="font-display text-2xl font-normal text-terracotta-subtle">
                 {step.number}
               </span>
-              <span className="text-label text-charcoal-muted uppercase text-[11px]">
+              <span className="text-label text-limestone-200 uppercase text-[11px]">
                 {step.phase}
               </span>
             </div>
 
             {/* Title & Deliverables */}
             <div className="md:col-span-4">
-              <h3 className="font-display text-xl lg:text-2xl font-normal text-charcoal tracking-tight group-hover:text-terracotta transition-colors duration-200">
+              <h3 className="font-display text-xl lg:text-2xl font-normal text-limestone tracking-tight group-hover:text-terracotta-subtle transition-colors duration-200">
                 {step.title}
               </h3>
-              <span className="text-label text-charcoal-muted mt-2 block font-mono text-[11px]">
+              <span className="text-label text-limestone-200 mt-2 block font-mono text-[11px]">
                 {step.deliverable}
               </span>
             </div>
 
             {/* Editorial Description */}
             <div className="md:col-span-6 pt-1 md:pt-0">
-              <p className="text-body text-charcoal-light font-normal leading-relaxed">
+              <p className="text-body text-limestone-200 font-normal leading-relaxed">
                 {step.description}
               </p>
             </div>

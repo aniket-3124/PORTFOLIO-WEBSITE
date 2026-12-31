@@ -5,25 +5,25 @@ export const About: React.FC = () => {
   return (
     <section
       id="about"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone-300"
+      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Chapter Marker */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone-300 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
-            <span className="text-label text-terracotta font-medium tracking-wider">
+            <span className="text-label text-terracotta-subtle font-medium tracking-wider">
               07 // BIOGRAPHY & BACKGROUND
             </span>
-            <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
-            <span className="text-label text-charcoal-muted uppercase">
+            <span className="w-8 h-[1px] bg-limestone/30" aria-hidden="true" />
+            <span className="text-label text-limestone-200 uppercase">
               About Aniket Gupta
             </span>
           </div>
-          <h2 className="text-display-l font-normal text-charcoal tracking-tight uppercase">
+          <h2 className="text-display-l font-normal text-limestone tracking-tight uppercase">
             DESIGNER PROFILE & CREDENTIALS
           </h2>
         </div>
-        <div className="text-body-sm text-charcoal-muted max-w-[420px]">
+        <div className="text-body-sm text-limestone-200 max-w-[420px]">
           Interior Designer and 3D Visualizer dedicated to transforming spatial concepts into functional, atmosphere-driven photorealistic spaces.
         </div>
       </div>
@@ -32,20 +32,20 @@ export const About: React.FC = () => {
         {/* Left Column (Columns 1-7): Biography & Education */}
         <div className="lg:col-span-7 space-y-8">
           <div className="space-y-4">
-            <h3 className="font-display text-2xl font-normal text-charcoal">
+            <h3 className="font-display text-2xl font-normal text-limestone">
               A problem-solving approach to spatial visualization
             </h3>
-            <p className="text-body-lg text-charcoal-light font-normal leading-relaxed">
+            <p className="text-body-lg text-limestone-200 font-normal leading-relaxed">
               Based in Kolkata, India, I specialize in understanding client requirements, developing design concepts, and translating them into realistic 3D visualizations. My approach balances functionality, spatial planning, aesthetics, materials, lighting, and practicality.
             </p>
-            <p className="text-body text-charcoal-muted font-normal leading-relaxed">
+            <p className="text-body text-limestone-200 font-normal leading-relaxed">
               I believe in a collaborative design process, working closely with architects, studios, and private clients throughout concept development, visualization, revisions, and final delivery to ensure outcomes align with the architectural vision.
             </p>
           </div>
 
           {/* Education & Qualifications Directly from CV */}
-          <div className="pt-6 border-t border-limestone-300 space-y-6">
-            <span className="text-label text-charcoal-muted block">
+          <div className="pt-6 border-t border-limestone/20 space-y-6">
+            <span className="text-label text-limestone-200 block">
               Qualifications & Academic Background
             </span>
 
@@ -89,13 +89,13 @@ export const About: React.FC = () => {
           </div>
 
           {/* Languages */}
-          <div className="pt-4 border-t border-limestone-300 flex flex-wrap gap-4 text-xs font-sans">
-            <div className="text-charcoal-muted">Verified Working Languages:</div>
-            <span className="font-medium text-charcoal">English (Moderate)</span>
+          <div className="pt-4 border-t border-limestone/20 flex flex-wrap gap-4 text-xs font-sans text-limestone-200">
+            <div className="text-limestone-200">Verified Working Languages:</div>
+            <span className="font-medium text-limestone">English (Moderate)</span>
             <span>•</span>
-            <span className="font-medium text-charcoal">Hindi (Fluent)</span>
+            <span className="font-medium text-limestone">Hindi (Fluent)</span>
             <span>•</span>
-            <span className="font-medium text-charcoal">Bengali (Fluent)</span>
+            <span className="font-medium text-limestone">Bengali (Fluent)</span>
           </div>
         </div>
 

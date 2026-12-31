@@ -6,19 +6,8 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="home"
-      className="relative w-full overflow-hidden bg-charcoal text-limestone"
+      className="relative w-full overflow-hidden text-limestone"
     >
-      {/* Full-bleed Environment Background + WCAG 2.2 AA Contrast Scrim */}
-      <div className="absolute inset-0 z-0" aria-hidden="true">
-        <img
-          src="/renders/forest-2.png"
-          alt=""
-          className="w-full h-full object-cover object-center"
-          loading="eager"
-        />
-        <div className="absolute inset-0 bg-charcoal/80" />
-      </div>
-
       <div className="relative z-10 pt-[110px] lg:pt-[150px] pb-[60px] lg:pb-[100px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto">
         {/* Editorial Meta Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-10 border-b border-limestone/25 gap-4">
@@ -106,7 +95,7 @@ export const Hero: React.FC = () => {
                 <span className="font-display font-bold text-charcoal uppercase tracking-wider">
                   ENVIRONMENT VISUALIZATION
                 </span>
-                <span className="font-mono text-[11px] text-charcoal">3DS MAX & V-RAY</span>
+                <span className="font-mono text-[11px] text-charcoal">BLENDER</span>
               </div>
             </div>
           </div>

@@ -15,25 +15,25 @@ export const EnvironmentVisualization: React.FC<EnvironmentVisualizationProps> =
   return (
     <section
       id="environment-visualization"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone-300"
+      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Chapter Marker */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone-300 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
-            <span className="text-label text-terracotta font-medium tracking-wider">
+            <span className="text-label text-terracotta-subtle font-medium tracking-wider">
               04 // ENVIRONMENT VISUALIZATION
             </span>
-            <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
-            <span className="text-label text-charcoal-muted uppercase">
+            <span className="w-8 h-[1px] bg-limestone/30" aria-hidden="true" />
+            <span className="text-label text-limestone-200 uppercase">
               Landscape & Atmospheric Study
             </span>
           </div>
-          <h2 className="text-display-l font-normal text-charcoal tracking-tight uppercase">
+          <h2 className="text-display-l font-normal text-limestone tracking-tight uppercase">
             ENVIRONMENT VISUALIZATION
           </h2>
         </div>
-        <p className="text-body text-charcoal-light max-w-[460px]">
+        <p className="text-body text-limestone-200 max-w-[460px]">
           Full-environment 3D world building combining dense conifer foliage, misty atmospheric depth, weathered timber architecture, and shoreline water reflections. Select the card to flip and read details.
         </p>
       </div>

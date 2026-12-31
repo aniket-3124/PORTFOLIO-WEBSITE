@@ -52,9 +52,20 @@ export function App() {
   }, []);
 
   return (
-    <div className="bg-limestone text-charcoal min-h-screen selection:bg-terracotta selection:text-limestone font-sans">
-      {/* 00: Global Sticky & Accessible Navigation */}
-      <Navbar activeSection={activeSection} />
+    <div className="relative bg-charcoal text-limestone min-h-screen selection:bg-terracotta selection:text-limestone font-sans">
+      {/* Global Hero Environment Background + WCAG 2.2 AA Contrast Scrim */}
+      <div className="fixed inset-0 z-0 pointer-events-none" aria-hidden="true">
+        <img
+          src="/renders/forest-2.png"
+          alt=""
+          className="w-full h-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-charcoal/85" />
+      </div>
+
+      <div className="relative z-10">
+        {/* 00: Global Sticky & Accessible Navigation */}
+        <Navbar activeSection={activeSection} />
 
       <main id="main-content">
         {/* 01: Hero Section */}
@@ -96,6 +107,7 @@ export function App() {
         item={selectedProject}
         onClose={() => setSelectedProject(null)}
       />
+      </div>
     </div>
   );
 }

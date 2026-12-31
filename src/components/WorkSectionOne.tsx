@@ -13,25 +13,25 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
   return (
     <section
       id="featured-one"
-      className="py-[100px] lg:py-[140px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone-300"
+      className="py-[100px] lg:py-[140px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Editorial Chapter Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone-300 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
-            <span className="text-label text-terracotta font-medium tracking-wider">
+            <span className="text-label text-terracotta-subtle font-medium tracking-wider">
               02 // FEATURED WORK
             </span>
-            <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
-            <span className="text-label text-charcoal-muted uppercase">
+            <span className="w-8 h-[1px] bg-limestone/30" aria-hidden="true" />
+            <span className="text-label text-limestone-200 uppercase">
               Spatial Studies (01 — {String(items.length).padStart(2, '0')})
             </span>
           </div>
-          <h2 className="text-display-l font-normal text-charcoal tracking-tight uppercase">
+          <h2 className="text-display-l font-normal text-limestone tracking-tight uppercase">
             ARCHITECTURAL INTERIORS & ATMOSPHERE
           </h2>
         </div>
-        <div className="text-body-sm text-charcoal-muted max-w-[420px]">
+        <div className="text-body-sm text-limestone-200 max-w-[420px]">
           Selected explorations demonstrating spatial massing, natural daylight transport, and millimeter-accurate modeling. Select any card to flip and read details.
         </div>
       </div>
