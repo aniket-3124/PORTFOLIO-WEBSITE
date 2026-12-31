@@ -34,7 +34,7 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Asymmetric Editorial Hero Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column (Columns 1-7): Typography & Core Proposition */}
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div className="space-y-6">
@@ -93,11 +93,11 @@ export const Hero: React.FC = () => {
           {/* Right Column (Columns 8-12): Strong Visual Reference */}
           <div className="lg:col-span-5 relative mt-4 lg:mt-0">
             <div className="relative border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
-              <div className="aspect-[4/5] overflow-hidden bg-limestone-200 relative rounded-[2px]">
+              <div className="aspect-[16/9] overflow-hidden bg-limestone-200 relative rounded-[2px]">
                 <img
                   src="/renders/interior-5.3.png"
                   alt="Contemporary lounge interior 3D visualization with timber floor lamp and pendant light by Aniket Gupta"
-                  className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
                   loading="eager"
                 />
               </div>
