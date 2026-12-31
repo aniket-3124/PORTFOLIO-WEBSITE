@@ -5,6 +5,7 @@ import { WorkSectionOne } from './components/WorkSectionOne';
 import { WorkSectionTwo } from './components/WorkSectionTwo';
 import { WorkSectionMisc } from './components/WorkSectionMisc';
 import { DaylightStudy } from './components/DaylightStudy';
+import { EnvironmentVisualization } from './components/EnvironmentVisualization';
 import { Process } from './components/Process';
 import { Software } from './components/Software';
 import { About } from './components/About';
@@ -25,6 +26,7 @@ export function App() {
         'featured-two',
         'miscellaneous',
         'daylight-study',
+        'environment-visualization',
         'process',
         'software',
         'about',
@@ -70,16 +72,19 @@ export function App() {
         {/* Interactive Lighting Study (Inspired by time-of-day experience) */}
         <DaylightStudy />
 
-        {/* 05: Approach or Process */}
+        {/* 06: Environment Visualization */}
+        <EnvironmentVisualization />
+
+        {/* 07: Approach or Process */}
         <Process />
 
-        {/* 06: Tools of the Trade */}
+        {/* 08: Tools of the Trade */}
         <Software />
 
-        {/* 07: About & Qualifications */}
+        {/* 09: About & Qualifications */}
         <About />
 
-        {/* 07: Contact & Project Enquiry */}
+        {/* 10: Contact & Project Enquiry */}
         <ProjectEnquiry />
       </main>
 

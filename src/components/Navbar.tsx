@@ -45,6 +45,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
   const navLinks = [
     { name: 'Work', href: '#featured-one', id: 'featured-one' },
     { name: 'Daylight Study', href: '#daylight-study', id: 'daylight-study' },
+    { name: 'Environment', href: '#environment-visualization', id: 'environment-visualization' },
     { name: 'Process', href: '#process', id: 'process' },
     { name: 'Software', href: '#software', id: 'software' },
     { name: 'About', href: '#about', id: 'about' },
