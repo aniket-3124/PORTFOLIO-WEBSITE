@@ -95,8 +95,8 @@ export const Hero: React.FC = () => {
             <div className="relative border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
               <div className="aspect-[16/9] overflow-hidden bg-limestone-200 relative rounded-[2px]">
                 <img
-                  src="/renders/interior-5.3.png"
-                  alt="Contemporary lounge interior 3D visualization with timber floor lamp and pendant light by Aniket Gupta"
+                  src="/renders/forest-2.png"
+                  alt="Lakeside forest environment 3D visualization with misty pine trees, weathered wooden cabin, wildflowers, and reflective water by Aniket Gupta"
                   className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
                   loading="eager"
                 />
@@ -104,7 +104,7 @@ export const Hero: React.FC = () => {
 
               <div className="mt-3 px-1 flex items-center justify-between text-xs text-charcoal-light">
                 <span className="font-display font-bold text-charcoal uppercase tracking-wider">
-                  INTERIOR VISUALIZATION
+                  ENVIRONMENT VISUALIZATION
                 </span>
                 <span className="font-mono text-[11px] text-charcoal">3DS MAX & V-RAY</span>
               </div>
