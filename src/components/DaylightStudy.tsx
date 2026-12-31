@@ -69,18 +69,18 @@ export const DaylightStudy: React.FC = () => {
         </p>
       </div>
 
-      {/* Main Interactive Showcase */}
-      <div className="border border-limestone/50 bg-limestone-100/80 backdrop-blur-md p-4 sm:p-6 lg:p-8 rounded-[2px] space-y-6">
+      {/* Main Interactive Liquid Glass Showcase */}
+      <div className="liquid-glass p-4 sm:p-6 lg:p-8 rounded-[26px] space-y-6">
         {/* Time Selector Navigation Bar */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-limestone-300 gap-4">
-          <div className="text-label text-charcoal-muted uppercase">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-limestone/20 gap-4">
+          <div className="text-label text-limestone-200 uppercase">
             Select Lighting Condition:
           </div>
 
           <div
             role="tablist"
             aria-label="Select morning or evening lighting study"
-            className="grid grid-cols-2 gap-2 p-1 bg-limestone-200 border border-limestone-300 rounded-[2px]"
+            className="grid grid-cols-2 gap-1.5 p-1.5 liquid-glass-subtle rounded-full"
           >
             {timeStates.map((state) => {
               const isSelected = selectedTime.id === state.id;
@@ -91,15 +91,13 @@ export const DaylightStudy: React.FC = () => {
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setSelectedTime(state)}
-                  className={`flex items-center justify-center space-x-2 px-5 py-2.5 text-xs font-sans font-medium tracking-wider uppercase transition-all duration-200 rounded-[2px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta ${
+                  className={`flex items-center justify-center space-x-2 px-5 py-2 text-xs font-sans font-medium tracking-wider uppercase transition-all duration-250 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone ${
                     isSelected
-                      ? 'bg-charcoal text-limestone shadow-none'
-                      : 'text-charcoal hover:text-charcoal-light'
+                      ? 'liquid-glass-accent text-limestone'
+                      : 'text-limestone-200 hover:text-limestone hover:bg-limestone/10'
                   }`}
                 >
-                  <span className={isSelected ? 'text-terracotta' : 'text-charcoal-muted'}>
-                    {state.icon}
-                  </span>
+                  <span>{state.icon}</span>
                   <span>{state.id === 'morning' ? 'Morning' : 'Evening'}</span>
                 </button>
               );
@@ -108,7 +106,7 @@ export const DaylightStudy: React.FC = () => {
         </div>
 
         {/* Dynamic Architectural Render Frame */}
-        <div className="relative aspect-[16/9] w-full overflow-hidden bg-limestone-200 rounded-[2px] border border-limestone-300">
+        <div className="relative aspect-[16/9] w-full overflow-hidden bg-charcoal/40 rounded-[18px] border border-limestone/20">
           <img
             key={selectedTime.id}
             src={selectedTime.image}
@@ -116,21 +114,21 @@ export const DaylightStudy: React.FC = () => {
             className="w-full h-full object-cover transition-opacity duration-500 ease-in-out"
           />
 
-          {/* Floating Time Badge */}
-          <div className="absolute top-4 left-4 bg-charcoal/90 text-limestone px-3.5 py-1.5 rounded-[2px] text-xs font-sans font-medium uppercase tracking-wider flex items-center space-x-2">
-            <span className="text-terracotta" aria-hidden="true">•</span>
+          {/* Floating Liquid Glass Time Pill */}
+          <div className="absolute top-4 left-4 liquid-glass-pill text-limestone px-4 py-1.5 rounded-full text-xs font-sans font-medium uppercase tracking-wider flex items-center space-x-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-terracotta-subtle" aria-hidden="true" />
             <span>{selectedTime.timeLabel} — {selectedTime.name}</span>
           </div>
         </div>
 
         {/* Synchronized Telemetry & Readouts Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pt-6 border-t border-limestone-300">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pt-6 border-t border-limestone/20">
           {/* Narrative Description (7 cols) */}
           <div className="md:col-span-7 space-y-2">
-            <span className="text-label text-terracotta font-medium">
+            <span className="text-label text-terracotta-subtle font-medium">
               Lighting Behavior & Atmospheric Intent
             </span>
-            <p className="text-body text-charcoal-light leading-relaxed">
+            <p className="text-body text-limestone-200 leading-relaxed">
               {selectedTime.description}
             </p>
           </div>
@@ -138,30 +136,30 @@ export const DaylightStudy: React.FC = () => {
           {/* Technical Readouts (5 cols) */}
           <div className="md:col-span-5 grid grid-cols-2 gap-4 text-xs font-sans">
             <div>
-              <span className="block text-label text-charcoal-muted mb-1">
+              <span className="block text-label text-limestone-200 mb-1">
                 Sun Coordinates
               </span>
-              <span className="font-mono text-charcoal font-medium">
+              <span className="font-mono text-limestone font-medium">
                 {selectedTime.sunElevation}
               </span>
             </div>
             <div>
-              <span className="block text-label text-charcoal-muted mb-1">
+              <span className="block text-label text-limestone-200 mb-1">
                 Color Temp
               </span>
-              <span className="font-mono text-charcoal font-medium">
+              <span className="font-mono text-limestone font-medium">
                 {selectedTime.colorTemp}
               </span>
             </div>
             <div className="col-span-2">
-              <span className="block text-label text-charcoal-muted mb-1">
+              <span className="block text-label text-limestone-200 mb-1">
                 Primary Lighting Rig
               </span>
-              <span className="font-mono text-charcoal font-medium text-[11px]">
+              <span className="font-mono text-limestone font-medium text-[11px]">
                 {selectedTime.primaryLight}
               </span>
             </div>
-            <div className="col-span-2 pt-2 border-t border-limestone-300 text-[10px] text-charcoal-muted">
+            <div className="col-span-2 pt-2 border-t border-limestone/15 text-[11px] text-limestone-200">
               * Values represent architectural visualization settings & light simulation presets.
             </div>
           </div>

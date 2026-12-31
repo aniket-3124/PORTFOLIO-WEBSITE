@@ -50,18 +50,18 @@ export const About: React.FC = () => {
             </span>
 
             {/* Jadavpur Univ */}
-            <div className="border border-limestone/50 bg-limestone-100/80 backdrop-blur-md p-5 rounded-[2px] space-y-1.5">
-              <div className="flex items-center justify-between text-xs text-charcoal-muted font-mono">
+            <div className="liquid-glass liquid-glass-interactive p-5 rounded-[20px] space-y-1.5">
+              <div className="flex items-center justify-between text-xs text-limestone-200 font-mono">
                 <span>DIPLOMA 2026</span>
                 <span>KOLKATA, INDIA</span>
               </div>
               <div className="flex items-start space-x-3 pt-1">
-                <Award size={18} className="text-terracotta shrink-0 mt-0.5" />
+                <Award size={18} className="text-terracotta-subtle shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-display text-base font-normal text-charcoal">
+                  <h4 className="font-display text-base font-bold text-limestone">
                     Diploma in Multimedia & Animation with GenAI (DMAGAI)
                   </h4>
-                  <p className="text-xs text-charcoal-muted">
+                  <p className="text-xs text-limestone-200">
                     Jadavpur University
                   </p>
                 </div>
@@ -69,18 +69,18 @@ export const About: React.FC = () => {
             </div>
 
             {/* B.Com */}
-            <div className="border border-limestone/50 bg-limestone-100/80 backdrop-blur-md p-5 rounded-[2px] space-y-1.5">
-              <div className="flex items-center justify-between text-xs text-charcoal-muted font-mono">
+            <div className="liquid-glass liquid-glass-interactive p-5 rounded-[20px] space-y-1.5">
+              <div className="flex items-center justify-between text-xs text-limestone-200 font-mono">
                 <span>2022 – 2025</span>
                 <span>UNDERGRADUATE</span>
               </div>
               <div className="flex items-start space-x-3 pt-1">
-                <GraduationCap size={18} className="text-charcoal-muted shrink-0 mt-0.5" />
+                <GraduationCap size={18} className="text-limestone-200 shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-display text-base font-normal text-charcoal">
+                  <h4 className="font-display text-base font-bold text-limestone">
                     Bachelor of Commerce (B.Com)
                   </h4>
-                  <p className="text-xs text-charcoal-muted">
+                  <p className="text-xs text-limestone-200">
                     Prafulla Chandra College
                   </p>
                 </div>
@@ -101,37 +101,37 @@ export const About: React.FC = () => {
 
         {/* Right Column (Columns 8-12): Portrait Container & CV Download */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="border border-limestone/50 p-3 bg-limestone-100/80 backdrop-blur-md rounded-[2px]">
-            <div className="aspect-[4/5] overflow-hidden bg-limestone-200 rounded-[2px] relative">
+          <div className="liquid-glass liquid-glass-interactive p-3.5 rounded-[24px]">
+            <div className="aspect-[4/5] overflow-hidden bg-charcoal/40 rounded-[16px] border border-limestone/20 relative">
               <img
                 src="/profile.png"
                 alt="Aniket Gupta — Interior Designer & 3D Visualizer"
                 className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-[1.02]"
               />
             </div>
-            <div className="mt-3 px-1 flex items-center justify-between text-xs text-charcoal-muted">
-              <span className="font-display font-medium text-charcoal">ANIKET GUPTA</span>
+            <div className="mt-3.5 px-1.5 flex items-center justify-between text-xs text-limestone-200">
+              <span className="font-display font-bold text-limestone">ANIKET GUPTA</span>
               <span className="flex items-center space-x-1">
-                <MapPin size={12} className="text-terracotta" />
+                <MapPin size={12} className="text-terracotta-subtle" />
                 <span>Kolkata, West Bengal, India</span>
               </span>
             </div>
           </div>
 
           {/* Curriculum Vitae Download - Linked to Aniket_CV_.pdf */}
-          <div className="p-4 border border-limestone/50 bg-limestone-100/80 backdrop-blur-md rounded-[2px] flex items-center justify-between">
+          <div className="liquid-glass liquid-glass-interactive p-5 rounded-[20px] flex items-center justify-between gap-4">
             <div>
-              <span className="text-label text-charcoal font-medium block">
+              <span className="text-label text-limestone font-medium block">
                 Curriculum Vitae (PDF)
               </span>
-              <span className="text-xs text-charcoal-muted">
+              <span className="text-xs text-limestone-200">
                 Aniket_CV_.pdf • Verified Portfolio CV
               </span>
             </div>
             <a
               href="/Aniket_CV_.pdf"
               download="Aniket_Gupta_CV.pdf"
-              className="inline-flex items-center space-x-1.5 px-3.5 py-2 bg-charcoal text-limestone text-xs font-sans uppercase tracking-wider rounded-[2px] hover:bg-terracotta transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta"
+              className="inline-flex items-center space-x-1.5 px-4 py-2.5 liquid-glass-accent text-limestone text-xs font-sans font-medium uppercase tracking-wider rounded-full shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
               title="Download Aniket Gupta CV (PDF)"
             >
               <Download size={13} />

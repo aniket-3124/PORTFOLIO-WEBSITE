@@ -143,25 +143,25 @@ export const ProjectEnquiry: React.FC = () => {
           </div>
         </div>
 
-        {/* Right Column: Structured Editorial Form */}
-        <div className="lg:col-span-7 border border-limestone/50 p-6 sm:p-10 bg-limestone-100/80 backdrop-blur-md rounded-[2px]">
+        {/* Right Column: Apple Liquid Glass Form */}
+        <div className="lg:col-span-7 liquid-glass p-6 sm:p-10 rounded-[26px]">
           {isSubmitted ? (
             <div
               role="status"
               aria-live="polite"
               className="py-12 flex flex-col items-center justify-center text-center space-y-4"
             >
-              <CheckCircle2 size={44} className="text-terracotta" />
-              <h3 className="font-display text-2xl font-normal text-charcoal">
+              <CheckCircle2 size={44} className="text-terracotta-subtle" />
+              <h3 className="font-display text-2xl font-bold text-limestone">
                 Enquiry Dispatched
               </h3>
-              <p className="text-body text-charcoal-light max-w-[420px]">
+              <p className="text-body text-limestone-200 max-w-[420px]">
                 Thank you for reaching out. I will review your project details and respond within 6–8 hours.
               </p>
               <button
                 type="button"
                 onClick={() => setIsSubmitted(false)}
-                className="mt-4 px-6 py-2.5 bg-transparent border border-charcoal text-charcoal text-xs font-sans uppercase tracking-wider rounded-[2px] hover:bg-charcoal hover:text-limestone transition-colors duration-200"
+                className="mt-4 px-6 py-2.5 liquid-glass-btn text-limestone text-xs font-sans uppercase tracking-wider rounded-full"
               >
                 Send Another Note
               </button>
@@ -178,9 +178,9 @@ export const ProjectEnquiry: React.FC = () => {
               <div>
                 <label
                   htmlFor="name"
-                  className="block text-label text-charcoal font-medium mb-2"
+                  className="block text-label text-limestone font-medium mb-2"
                 >
-                  Your Name <span className="text-terracotta" aria-hidden="true">*</span>
+                  Your Name <span className="text-terracotta-subtle" aria-hidden="true">*</span>
                 </label>
                 <input
                   type="text"
@@ -192,12 +192,12 @@ export const ProjectEnquiry: React.FC = () => {
                   aria-required="true"
                   aria-invalid={!!errors.name}
                   aria-describedby={errors.name ? 'name-error' : undefined}
-                  className={`w-full h-[56px] px-4 bg-transparent border rounded-[2px] font-sans text-base text-charcoal placeholder:text-charcoal-muted/60 transition-colors duration-200 focus:outline-none focus:border-terracotta focus:ring-1 focus:ring-terracotta ${
-                    errors.name ? 'border-red-500' : 'border-limestone-300'
+                  className={`w-full h-[56px] px-4 rounded-[14px] font-sans text-base liquid-glass-input ${
+                    errors.name ? '!border-red-400' : ''
                   }`}
                 />
                 {errors.name && (
-                  <p id="name-error" className="mt-1.5 text-xs text-red-600 flex items-center gap-1 font-sans">
+                  <p id="name-error" className="mt-1.5 text-xs text-red-300 flex items-center gap-1 font-sans">
                     <AlertCircle size={13} /> {errors.name}
                   </p>
                 )}
@@ -207,9 +207,9 @@ export const ProjectEnquiry: React.FC = () => {
               <div>
                 <label
                   htmlFor="email"
-                  className="block text-label text-charcoal font-medium mb-2"
+                  className="block text-label text-limestone font-medium mb-2"
                 >
-                  Email Address <span className="text-terracotta" aria-hidden="true">*</span>
+                  Email Address <span className="text-terracotta-subtle" aria-hidden="true">*</span>
                 </label>
                 <input
                   type="email"
@@ -221,12 +221,12 @@ export const ProjectEnquiry: React.FC = () => {
                   aria-required="true"
                   aria-invalid={!!errors.email}
                   aria-describedby={errors.email ? 'email-error' : undefined}
-                  className={`w-full h-[56px] px-4 bg-transparent border rounded-[2px] font-sans text-base text-charcoal placeholder:text-charcoal-muted/60 transition-colors duration-200 focus:outline-none focus:border-terracotta focus:ring-1 focus:ring-terracotta ${
-                    errors.email ? 'border-red-500' : 'border-limestone-300'
+                  className={`w-full h-[56px] px-4 rounded-[14px] font-sans text-base liquid-glass-input ${
+                    errors.email ? '!border-red-400' : ''
                   }`}
                 />
                 {errors.email && (
-                  <p id="email-error" className="mt-1.5 text-xs text-red-600 flex items-center gap-1 font-sans">
+                  <p id="email-error" className="mt-1.5 text-xs text-red-300 flex items-center gap-1 font-sans">
                     <AlertCircle size={13} /> {errors.email}
                   </p>
                 )}
@@ -236,7 +236,7 @@ export const ProjectEnquiry: React.FC = () => {
               <div>
                 <label
                   htmlFor="projectType"
-                  className="block text-label text-charcoal font-medium mb-2"
+                  className="block text-label text-limestone font-medium mb-2"
                 >
                   Project Type
                 </label>
@@ -245,10 +245,10 @@ export const ProjectEnquiry: React.FC = () => {
                   name="projectType"
                   value={formData.projectType}
                   onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
-                  className="w-full h-[56px] px-4 bg-limestone-100 border border-limestone-300 rounded-[2px] font-sans text-base text-charcoal transition-colors duration-200 focus:outline-none focus:border-terracotta focus:ring-1 focus:ring-terracotta cursor-pointer"
+                  className="w-full h-[56px] px-4 rounded-[14px] font-sans text-base liquid-glass-input cursor-pointer"
                 >
                   {projectTypeOptions.map((opt) => (
-                    <option key={opt} value={opt} className="bg-limestone text-charcoal">
+                    <option key={opt} value={opt} className="bg-charcoal text-limestone">
                       {opt}
                     </option>
                   ))}
@@ -259,9 +259,9 @@ export const ProjectEnquiry: React.FC = () => {
               <div>
                 <label
                   htmlFor="message"
-                  className="block text-label text-charcoal font-medium mb-2"
+                  className="block text-label text-limestone font-medium mb-2"
                 >
-                  Project Details & Scope <span className="text-terracotta" aria-hidden="true">*</span>
+                  Project Details & Scope <span className="text-terracotta-subtle" aria-hidden="true">*</span>
                 </label>
                 <textarea
                   id="message"
@@ -273,12 +273,12 @@ export const ProjectEnquiry: React.FC = () => {
                   aria-required="true"
                   aria-invalid={!!errors.message}
                   aria-describedby={errors.message ? 'message-error' : undefined}
-                  className={`w-full min-h-[160px] p-4 bg-transparent border rounded-[2px] font-sans text-base text-charcoal placeholder:text-charcoal-muted/60 resize-y transition-colors duration-200 focus:outline-none focus:border-terracotta focus:ring-1 focus:ring-terracotta ${
-                    errors.message ? 'border-red-500' : 'border-limestone-300'
+                  className={`w-full min-h-[160px] p-4 rounded-[14px] font-sans text-base liquid-glass-input resize-y ${
+                    errors.message ? '!border-red-400' : ''
                   }`}
                 />
                 {errors.message && (
-                  <p id="message-error" className="mt-1.5 text-xs text-red-600 flex items-center gap-1 font-sans">
+                  <p id="message-error" className="mt-1.5 text-xs text-red-300 flex items-center gap-1 font-sans">
                     <AlertCircle size={13} /> {errors.message}
                   </p>
                 )}
@@ -287,7 +287,7 @@ export const ProjectEnquiry: React.FC = () => {
               {submitError && (
                 <div
                   role="alert"
-                  className="p-3.5 border border-red-500 bg-red-50/70 rounded-[2px] text-xs text-red-700 flex items-start gap-2 font-sans"
+                  className="p-3.5 border border-red-400/70 bg-red-950/50 rounded-[14px] text-xs text-red-200 flex items-start gap-2 font-sans"
                 >
                   <AlertCircle size={15} className="shrink-0 mt-0.5" />
                   <span>{submitError}</span>
@@ -299,7 +299,7 @@ export const ProjectEnquiry: React.FC = () => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="group inline-flex items-center justify-center h-[52px] px-8 rounded-[2px] bg-terracotta text-limestone font-sans text-[14px] font-medium tracking-wide uppercase transition-all duration-200 hover:bg-terracotta-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta disabled:opacity-70 cursor-pointer"
+                  className="group inline-flex items-center justify-center h-[52px] px-8 rounded-full liquid-glass-accent text-limestone font-sans text-[14px] font-medium tracking-wide uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone disabled:opacity-70 cursor-pointer"
                 >
                   <span>{isSubmitting ? 'Transmitting...' : 'SEND PROJECT ENQUIRY'}</span>
                   <ArrowRight
@@ -311,7 +311,7 @@ export const ProjectEnquiry: React.FC = () => {
 
                 <a
                   href="mailto:aniketgupta3124@gmail.com?subject=Project%20Inquiry%20via%20Portfolio"
-                  className="inline-flex items-center justify-center h-[52px] px-6 rounded-[2px] border border-charcoal text-charcoal font-sans text-xs uppercase tracking-wider hover:bg-charcoal hover:text-limestone transition-colors duration-200 text-center"
+                  className="inline-flex items-center justify-center h-[52px] px-6 rounded-full liquid-glass-btn text-limestone font-sans text-xs uppercase tracking-wider text-center"
                 >
                   Open in Email Client
                 </a>

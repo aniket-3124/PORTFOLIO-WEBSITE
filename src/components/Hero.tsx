@@ -4,13 +4,10 @@ import { portfolioData } from '../data/portfolioData';
 
 export const Hero: React.FC = () => {
   return (
-    <section
-      id="home"
-      className="relative w-full overflow-hidden text-limestone"
-    >
-      <div className="relative z-10 pt-[110px] lg:pt-[150px] pb-[60px] lg:pb-[100px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto">
+    <section id="home" className="relative w-full overflow-hidden text-limestone">
+      <div className="relative z-10 pt-[124px] lg:pt-[156px] pb-[64px] lg:pb-[104px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto">
         {/* Editorial Meta Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-10 border-b border-limestone/25 gap-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-10 border-b border-limestone/20 gap-4">
           <div className="flex items-center space-x-3">
             <span className="w-2 h-2 rounded-full bg-terracotta-subtle" aria-hidden="true" />
             <span className="text-label text-limestone font-medium">
@@ -27,7 +24,7 @@ export const Hero: React.FC = () => {
           {/* Left Column (Columns 1-7): Typography & Core Proposition */}
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div className="space-y-6">
-              <h1 className="text-display-xl font-bold text-limestone tracking-tight">
+              <h1 className="text-display-xl font-bold text-limestone tracking-tight drop-shadow-[0_2px_16px_rgba(0,0,0,0.35)]">
                 Spaces imagined.<br />
                 <span className="text-limestone-200">Atmospheres crafted.</span>
               </h1>
@@ -39,11 +36,11 @@ export const Hero: React.FC = () => {
               </div>
             </div>
 
-            {/* Primary & Secondary Action Buttons (WCAG 2.2 AA >= 4.5:1 Contrast) */}
+            {/* Primary & Secondary Liquid Glass Action Buttons */}
             <div className="pt-10 flex flex-wrap items-center gap-4">
               <a
                 href="#featured-one"
-                className="group inline-flex items-center justify-center h-[52px] px-7 rounded-[2px] bg-terracotta-hover text-limestone font-sans text-[14px] font-medium tracking-wide uppercase transition-all duration-200 hover:bg-[#874F39] focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
+                className="group inline-flex items-center justify-center h-[52px] px-7 rounded-full liquid-glass-accent text-limestone font-sans text-[14px] font-medium tracking-wide uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
               >
                 <span>Explore Work</span>
                 <ArrowDown
@@ -55,7 +52,7 @@ export const Hero: React.FC = () => {
 
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center h-[52px] px-7 rounded-[2px] bg-transparent border border-limestone text-limestone font-sans text-[14px] font-medium tracking-wide uppercase transition-all duration-200 hover:bg-limestone hover:text-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
+                className="inline-flex items-center justify-center h-[52px] px-7 rounded-full liquid-glass-btn text-limestone font-sans text-[14px] font-medium tracking-wide uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
               >
                 <span>Contact</span>
                 <ArrowUpRight size={16} className="ml-2" aria-hidden="true" />
@@ -63,7 +60,7 @@ export const Hero: React.FC = () => {
             </div>
 
             {/* Core Metadata Bar */}
-            <div className="mt-12 pt-8 border-t border-limestone/25 grid grid-cols-2 sm:grid-cols-3 gap-6 text-limestone">
+            <div className="mt-12 pt-8 border-t border-limestone/20 grid grid-cols-2 sm:grid-cols-3 gap-6 text-limestone">
               <div>
                 <span className="block text-label text-limestone-200 mb-1">Total Works</span>
                 <span className="font-mono text-sm font-medium text-limestone">{portfolioData.length} Cataloged Works</span>
@@ -79,33 +76,35 @@ export const Hero: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column (Columns 8-12): Strong Visual Reference */}
+          {/* Right Column (Columns 8-12): Liquid Glass Feature Card */}
           <div className="lg:col-span-5 relative mt-4 lg:mt-0">
-            <div className="relative border border-limestone/50 p-3 bg-limestone-100/80 backdrop-blur-md rounded-[2px]">
-              <div className="aspect-[16/9] overflow-hidden bg-limestone-200 relative rounded-[2px]">
+            <div className="liquid-glass liquid-glass-interactive p-3.5 rounded-[24px]">
+              <div className="aspect-[16/9] overflow-hidden bg-charcoal/40 relative rounded-[16px] border border-limestone/20">
                 <img
                   src="/renders/forest-2.png"
                   alt="Lakeside forest environment 3D visualization with misty pine trees, weathered wooden cabin, wildflowers, and reflective water by Aniket Gupta"
-                  className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.02]"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.03]"
                   loading="eager"
                 />
               </div>
 
-              <div className="mt-3 px-1 flex items-center justify-between text-xs text-charcoal-light">
-                <span className="font-display font-bold text-charcoal uppercase tracking-wider">
+              <div className="mt-3.5 px-1.5 flex items-center justify-between text-xs text-limestone-200">
+                <span className="font-display font-bold text-limestone uppercase tracking-wider">
                   ENVIRONMENT VISUALIZATION
                 </span>
-                <span className="font-mono text-[11px] text-charcoal">BLENDER</span>
+                <span className="font-mono text-[11px] text-limestone px-2.5 py-0.5 rounded-full liquid-glass-pill">
+                  BLENDER
+                </span>
               </div>
             </div>
           </div>
         </div>
 
         {/* Subtle Scroll Cue */}
-        <div className="mt-14 pt-6 border-t border-limestone/25 flex items-center justify-between text-xs text-limestone-200">
+        <div className="mt-14 pt-6 border-t border-limestone/20 flex items-center justify-between text-xs text-limestone-200">
           <a
             href="#featured-one"
-            className="inline-flex items-center space-x-2 text-limestone-200 hover:text-limestone transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone rounded-[2px]"
+            className="inline-flex items-center space-x-2 text-limestone-200 hover:text-limestone transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone rounded-full px-2 py-1"
             aria-label="Scroll down to featured works"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-terracotta-subtle animate-pulse" />

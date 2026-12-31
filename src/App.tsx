@@ -58,9 +58,16 @@ export function App() {
         <img
           src="/renders/forest-2.png"
           alt=""
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-center scale-[1.01]"
         />
-        <div className="absolute inset-0 bg-charcoal/85" />
+        <div className="absolute inset-0 bg-[#222421]/[0.72]" />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse 90% 60% at 50% 0%, rgba(255,255,255,0.06) 0%, rgba(16,18,15,0.28) 100%)',
+          }}
+        />
       </div>
 
       <div className="relative z-10">

@@ -7,7 +7,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-charcoal/90 text-limestone pt-20 pb-16 px-5 sm:px-8 lg:px-[60px] border-t border-limestone/20">
+    <footer className="liquid-glass-subtle border-x-0 border-b-0 border-t border-limestone/20 text-limestone pt-20 pb-16 px-5 sm:px-8 lg:px-[60px]">
       <div className="max-w-[1320px] mx-auto">
         {/* Top Tier: Monograph Identification & Back to Top */}
         <div className="flex flex-col md:flex-row md:items-baseline justify-between pb-16 border-b border-charcoal-light/40 gap-8">
@@ -38,7 +38,7 @@ export const Footer: React.FC = () => {
         <div className="py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 border-b border-charcoal-light/40">
           {/* Location */}
           <div>
-            <span className="block text-label text-charcoal-muted uppercase mb-3">
+            <span className="block text-label text-limestone-200 uppercase mb-3">
               Location / Studio
             </span>
             <address className="not-italic text-sm font-sans text-limestone leading-relaxed">
@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
 
           {/* Email */}
           <div>
-            <span className="block text-label text-charcoal-muted uppercase mb-3">
+            <span className="block text-label text-limestone-200 uppercase mb-3">
               Electronic Mail
             </span>
             <a
@@ -62,7 +62,7 @@ export const Footer: React.FC = () => {
 
           {/* Phone */}
           <div>
-            <span className="block text-label text-charcoal-muted uppercase mb-3">
+            <span className="block text-label text-limestone-200 uppercase mb-3">
               Direct Telephone
             </span>
             <a
@@ -75,7 +75,7 @@ export const Footer: React.FC = () => {
 
           {/* Professional Network */}
           <div>
-            <span className="block text-label text-charcoal-muted uppercase mb-3">
+            <span className="block text-label text-limestone-200 uppercase mb-3">
               Network & Social
             </span>
             <ul className="space-y-1.5 text-sm font-sans">
@@ -104,7 +104,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Tier: Legal & Minimalist Colophon */}
-        <div className="pt-10 flex flex-col sm:flex-row items-center justify-between text-xs text-charcoal-muted font-sans gap-4">
+        <div className="pt-10 flex flex-col sm:flex-row items-center justify-between text-xs text-limestone-200 font-sans gap-4">
           <div>
             © {new Date().getFullYear()} Aniket Gupta. All rights reserved. Architectural imagery curated for portfolio display.
           </div>
