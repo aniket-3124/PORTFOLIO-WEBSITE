@@ -20,7 +20,7 @@ export const portfolioData: PortfolioItem[] = [
     itemNumber: '01',
     title: 'Contemporary Lounge Interior',
     category: 'Interior Visualization',
-    role: '3ds Max, Corona & Material Shading',
+    role: '3ds Max, V-Ray & Material Shading',
     year: '2026',
     description:
       'Warm minimalist living space featuring sheer diffused daylight, a sculpted timber floor lamp, low modular seating, and tactile rug and plaster finishes.',

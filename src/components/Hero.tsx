@@ -73,7 +73,7 @@ export const Hero: React.FC = () => {
             </div>
             <div>
               <span className="block text-label text-charcoal-muted mb-1">Specialization</span>
-              <span className="font-sans text-sm font-medium">3ds Max, Corona, V-Ray, Blender, After Effects & Adobe Premiere</span>
+              <span className="font-sans text-sm font-medium">3ds Max, V-Ray, Blender, After Effects & Adobe Premiere</span>
             </div>
           </div>
         </div>
@@ -83,8 +83,8 @@ export const Hero: React.FC = () => {
           <div className="relative border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
             <div className="aspect-[4/5] overflow-hidden bg-limestone-200 relative rounded-[2px]">
               <img
-                src="/renders/interior-5.png"
-                alt="Contemporary lounge interior 3D visualization by Aniket Gupta"
+                src="/renders/interior-5.3.png"
+                alt="Contemporary lounge interior 3D visualization with timber floor lamp and pendant light by Aniket Gupta"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-[1.02]"
                 loading="eager"
               />
@@ -94,7 +94,7 @@ export const Hero: React.FC = () => {
               <span className="font-display font-medium text-charcoal uppercase tracking-wider">
                 INTERIOR VISUALIZATION
               </span>
-              <span className="font-mono text-[11px]">3DS MAX & CORONA</span>
+              <span className="font-mono text-[11px]">3DS MAX & V-RAY</span>
             </div>
           </div>
         </div>

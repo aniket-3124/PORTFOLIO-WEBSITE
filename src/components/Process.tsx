@@ -42,7 +42,7 @@ export const Process: React.FC = () => {
       number: '05',
       phase: 'FINALIZATION',
       title: 'Multi-Pass Rendering & Post-Compositing',
-      deliverable: 'Corona / V-Ray 4K Comp • Photoshop Finish',
+      deliverable: 'V-Ray 4K Comp • Photoshop Finish',
       description: 'Rendering beauty and ambient occlusion passes, final color balancing, and collaborative revisions to match the client vision.',
     },
   ];

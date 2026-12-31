@@ -21,7 +21,7 @@ export const CorePrinciples: React.FC = () => {
       number: '02',
       title: 'Physically-Based Lighting',
       subtitle: 'Atmospheric Physics',
-      description: 'Replicating real-world daylight paths, sun azimuth angles, and ambient bounce light using Corona and Chaos V-Ray.',
+      description: 'Replicating real-world daylight paths, sun azimuth angles, and ambient bounce light using Chaos V-Ray.',
       image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=900&auto=format&fit=crop',
     },
     {
