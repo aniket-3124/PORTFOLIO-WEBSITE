@@ -69,22 +69,22 @@ export function App() {
         {/* 04: Miscellaneous Work — Third Project Section (Exactly 8 Additional Works, Tiles 09–16) */}
         <WorkSectionMisc onSelectProject={setSelectedProject} />
 
-        {/* Interactive Lighting Study (Inspired by time-of-day experience) */}
+        {/* 03: Interactive Lighting Study (Inspired by time-of-day experience) */}
         <DaylightStudy />
 
-        {/* 06: Environment Visualization */}
+        {/* 04: Environment Visualization */}
         <EnvironmentVisualization onSelectProject={setSelectedProject} />
 
-        {/* 07: Approach or Process */}
+        {/* 05: Approach or Process */}
         <Process />
 
-        {/* 08: Tools of the Trade */}
+        {/* 06: Tools of the Trade */}
         <Software />
 
-        {/* 09: About & Qualifications */}
+        {/* 07: About & Qualifications */}
         <About />
 
-        {/* 10: Contact & Project Enquiry */}
+        {/* 08: Contact & Project Enquiry */}
         <ProjectEnquiry />
       </main>
 

@@ -57,7 +57,7 @@ export const Process: React.FC = () => {
         <div>
           <div className="flex items-center space-x-3 mb-2">
             <span className="text-label text-terracotta font-medium tracking-wider">
-              07 // EXECUTION PROCESS
+              05 // EXECUTION PROCESS
             </span>
             <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
             <span className="text-label text-charcoal-muted uppercase">

@@ -102,7 +102,7 @@ export const ProjectEnquiry: React.FC = () => {
         {/* Left Column: Editorial Invitation */}
         <div className="lg:col-span-5 space-y-6">
           <span className="text-label text-terracotta font-medium tracking-wider block">
-            10 // INITIATE COLLABORATION
+            08 // INITIATE COLLABORATION
           </span>
           <h2 className="text-display-l font-normal text-charcoal tracking-tight">
             Have a project in mind?

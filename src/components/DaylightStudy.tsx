@@ -53,7 +53,7 @@ export const DaylightStudy: React.FC = () => {
         <div>
           <div className="flex items-center space-x-3 mb-2">
             <span className="text-label text-terracotta font-medium tracking-wider">
-              05 // FEATURED INTERACTIVE STORY
+              03 // FEATURED INTERACTIVE STORY
             </span>
             <span className="w-8 h-[1px] bg-limestone-300" aria-hidden="true" />
             <span className="text-label text-charcoal-muted uppercase">

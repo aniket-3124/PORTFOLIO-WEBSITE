@@ -68,7 +68,7 @@ export const Software: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between pb-10 mb-8 border-b border-limestone-300 gap-6">
         <div>
           <span className="text-label text-terracotta font-medium mb-3 block">
-            08 // TECHNICAL INSTRUMENTATION
+            06 // TECHNICAL INSTRUMENTATION
           </span>
           <h2 className="text-h1 font-normal text-charcoal tracking-tight uppercase">
             TOOLS OF THE TRADE
