@@ -68,7 +68,7 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
             className="w-full h-full text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-terracotta rounded-[2px] block"
           >
             <div
-              className={`border border-limestone-300 bg-limestone-100 rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-charcoal/40 ${
+              className={`border border-limestone/50 bg-limestone-100/80 backdrop-blur-md rounded-[2px] flex flex-col justify-between h-full transition-colors duration-200 group-hover:border-limestone/80 ${
                 isHero ? 'p-4 sm:p-6' : 'p-3'
               }`}
             >
@@ -184,7 +184,7 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
         {/* BACK FACE */}
         <div
           aria-hidden={!isFlipped}
-          className={`flip-card-face flip-card-back bg-charcoal text-limestone border border-charcoal rounded-[2px] flex flex-col justify-between overflow-y-auto ${
+          className={`flip-card-face flip-card-back bg-charcoal/80 backdrop-blur-md text-limestone border border-limestone/25 rounded-[2px] flex flex-col justify-between overflow-y-auto ${
             isHero ? 'p-6 sm:p-8 lg:p-10' : isCompact ? 'p-4 sm:p-5' : 'p-5 sm:p-6'
           } ${isFlipped ? 'pointer-events-auto' : 'pointer-events-none select-none'}`}
         >

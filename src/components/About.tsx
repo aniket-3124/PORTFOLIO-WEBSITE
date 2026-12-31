@@ -50,7 +50,7 @@ export const About: React.FC = () => {
             </span>
 
             {/* Jadavpur Univ */}
-            <div className="border border-limestone-300 bg-limestone-100 p-5 rounded-[2px] space-y-1.5">
+            <div className="border border-limestone/50 bg-limestone-100/80 backdrop-blur-md p-5 rounded-[2px] space-y-1.5">
               <div className="flex items-center justify-between text-xs text-charcoal-muted font-mono">
                 <span>DIPLOMA 2026</span>
                 <span>KOLKATA, INDIA</span>
@@ -69,7 +69,7 @@ export const About: React.FC = () => {
             </div>
 
             {/* B.Com */}
-            <div className="border border-limestone-300 bg-limestone-100 p-5 rounded-[2px] space-y-1.5">
+            <div className="border border-limestone/50 bg-limestone-100/80 backdrop-blur-md p-5 rounded-[2px] space-y-1.5">
               <div className="flex items-center justify-between text-xs text-charcoal-muted font-mono">
                 <span>2022 – 2025</span>
                 <span>UNDERGRADUATE</span>
@@ -101,7 +101,7 @@ export const About: React.FC = () => {
 
         {/* Right Column (Columns 8-12): Portrait Container & CV Download */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
+          <div className="border border-limestone/50 p-3 bg-limestone-100/80 backdrop-blur-md rounded-[2px]">
             <div className="aspect-[4/5] overflow-hidden bg-limestone-200 rounded-[2px] relative">
               <img
                 src="/profile.png"
@@ -119,7 +119,7 @@ export const About: React.FC = () => {
           </div>
 
           {/* Curriculum Vitae Download - Linked to Aniket_CV_.pdf */}
-          <div className="p-4 border border-limestone-300 bg-limestone-100 rounded-[2px] flex items-center justify-between">
+          <div className="p-4 border border-limestone/50 bg-limestone-100/80 backdrop-blur-md rounded-[2px] flex items-center justify-between">
             <div>
               <span className="text-label text-charcoal font-medium block">
                 Curriculum Vitae (PDF)

@@ -81,7 +81,7 @@ export const Hero: React.FC = () => {
 
           {/* Right Column (Columns 8-12): Strong Visual Reference */}
           <div className="lg:col-span-5 relative mt-4 lg:mt-0">
-            <div className="relative border border-limestone-300 p-3 bg-limestone-100 rounded-[2px]">
+            <div className="relative border border-limestone/50 p-3 bg-limestone-100/80 backdrop-blur-md rounded-[2px]">
               <div className="aspect-[16/9] overflow-hidden bg-limestone-200 relative rounded-[2px]">
                 <img
                   src="/renders/forest-2.png"

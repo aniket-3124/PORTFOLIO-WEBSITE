@@ -144,7 +144,7 @@ export const ProjectEnquiry: React.FC = () => {
         </div>
 
         {/* Right Column: Structured Editorial Form */}
-        <div className="lg:col-span-7 border border-limestone-300 p-6 sm:p-10 bg-limestone-100 rounded-[2px]">
+        <div className="lg:col-span-7 border border-limestone/50 p-6 sm:p-10 bg-limestone-100/80 backdrop-blur-md rounded-[2px]">
           {isSubmitted ? (
             <div
               role="status"

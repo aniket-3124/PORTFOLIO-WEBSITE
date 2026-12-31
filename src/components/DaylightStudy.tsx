@@ -70,7 +70,7 @@ export const DaylightStudy: React.FC = () => {
       </div>
 
       {/* Main Interactive Showcase */}
-      <div className="border border-limestone-300 bg-limestone-100 p-4 sm:p-6 lg:p-8 rounded-[2px] space-y-6">
+      <div className="border border-limestone/50 bg-limestone-100/80 backdrop-blur-md p-4 sm:p-6 lg:p-8 rounded-[2px] space-y-6">
         {/* Time Selector Navigation Bar */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-limestone-300 gap-4">
           <div className="text-label text-charcoal-muted uppercase">
