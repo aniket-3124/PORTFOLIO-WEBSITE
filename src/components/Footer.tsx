@@ -109,7 +109,7 @@ export const Footer: React.FC = () => {
             © {new Date().getFullYear()} Aniket Gupta. All rights reserved. Architectural imagery curated for portfolio display.
           </div>
           <div className="flex items-center space-x-6 text-[11px] uppercase tracking-wider">
-            <span>Space Grotesk & Inter</span>
+            <span>Roboto Bold & Helvetica Now</span>
             <span>•</span>
             <span>Limestone & Charcoal</span>
           </div>

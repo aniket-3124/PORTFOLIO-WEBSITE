@@ -26,7 +26,7 @@ export default {
         },
       },
       fontFamily: {
-        display: ['"Space Grotesk"', 'sans-serif'],
+        display: ['Roboto', 'sans-serif'],
         sans: ['"Helvetica Now Text"', '"Helvetica Now Display"', '"Helvetica Now"', '"Helvetica Neue"', 'Helvetica', 'Arial', 'sans-serif'],
       },
       borderRadius: {
