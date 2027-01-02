@@ -13,10 +13,10 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
   return (
     <section
       id="featured-one"
-      className="py-[100px] lg:py-[140px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
+      className="py-12 lg:py-16 px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Editorial Chapter Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-6 mb-8 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
             <span className="text-label text-terracotta-subtle font-medium tracking-wider">
@@ -41,7 +41,7 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
           2nd & 3rd: Banquet Event Hall (both side by side)
           4th: Contemporary Lounge Interior
           5th: 3D Cutaway Floor Plan Study */}
-      <div className="space-y-12 lg:space-y-16">
+      <div className="space-y-8 lg:space-y-10">
         {items[0] && (
           <FlippableProjectCard
             item={items[0]}

@@ -96,7 +96,7 @@ export const ProjectEnquiry: React.FC = () => {
   return (
     <section
       id="contact"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
+      className="py-12 lg:py-16 px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         {/* Left Column: Editorial Invitation */}

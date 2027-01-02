@@ -1,12 +1,11 @@
 import React from 'react';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
-import { HeroHouse3D } from './HeroHouse3D';
 
 export const Hero: React.FC = () => {
   return (
     <section id="home" className="relative w-full overflow-hidden text-limestone">
-      <div className="relative z-10 pt-[96px] lg:pt-[114px] pb-[48px] lg:pb-[72px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto">
+      <div className="relative z-10 pt-[96px] lg:pt-[110px] pb-[40px] lg:pb-[52px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto">
         {/* Editorial Meta Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 mb-7 border-b border-limestone/20 gap-3">
           <div className="flex items-center space-x-3">
@@ -77,19 +76,24 @@ export const Hero: React.FC = () => {
             </div>
           </div>
 
-          {/* Right Column (Columns 7-12): Interactive Scroll-Driven 3D House Card */}
+          {/* Right Column (Columns 7-12): BUILDING 2.1 Liquid Glass Feature Card */}
           <div className="lg:col-span-6 relative mt-2 lg:mt-0">
             <div className="liquid-glass liquid-glass-interactive p-3 rounded-[24px]">
-              <div className="aspect-[16/10] overflow-hidden relative rounded-[16px]">
-                <HeroHouse3D />
+              <div className="aspect-[16/9] overflow-hidden bg-charcoal/40 relative rounded-[16px] border border-limestone/20">
+                <img
+                  src="/renders/building-2.1.png"
+                  alt="Multi-story residential apartment exterior 3D visualization with balconies and ground stilt lighting by Aniket Gupta"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.03]"
+                  loading="eager"
+                />
               </div>
 
               <div className="mt-3 px-1.5 flex items-center justify-between text-xs text-limestone-200">
                 <span className="font-display font-bold text-limestone uppercase tracking-wider">
-                  INTERACTIVE 3D ARCHITECTURE
+                  EXTERIOR VISUALIZATION
                 </span>
                 <span className="font-mono text-[11px] text-limestone px-2.5 py-0.5 rounded-full liquid-glass-pill">
-                  BLENDER
+                  3DS MAX &amp; V-RAY
                 </span>
               </div>
             </div>
@@ -97,7 +101,7 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Subtle Scroll Cue */}
-        <div className="mt-10 pt-5 border-t border-limestone/20 flex items-center justify-between text-xs text-limestone-200">
+        <div className="mt-8 pt-4 border-t border-limestone/20 flex items-center justify-between text-xs text-limestone-200">
           <a
             href="#featured-one"
             className="inline-flex items-center space-x-2 text-limestone-200 hover:text-limestone transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone rounded-full px-2 py-1"

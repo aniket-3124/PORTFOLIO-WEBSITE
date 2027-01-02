@@ -8,7 +8,7 @@ export default defineConfig({
     port: 3000,
     open: false,
     watch: {
-      ignored: ['**/IMAGES/**', '**/public/renders/**'],
+      ignored: ['**/IMAGES/**'],
     },
   },
 });

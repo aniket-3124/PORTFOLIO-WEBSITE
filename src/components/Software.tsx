@@ -62,10 +62,10 @@ export const Software: React.FC = () => {
   return (
     <section
       id="software"
-      className="py-[100px] lg:py-[140px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
+      className="py-12 lg:py-16 px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Section Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-10 mb-8 border-b border-limestone/20 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-6 mb-6 border-b border-limestone/20 gap-6">
         <div>
           <span className="text-label text-terracotta-subtle font-medium mb-3 block">
             06 // TECHNICAL INSTRUMENTATION
@@ -84,7 +84,7 @@ export const Software: React.FC = () => {
         {tools.map((tool) => (
           <div
             key={tool.number}
-            className="group py-8 lg:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8 items-baseline transition-colors duration-200 hover:bg-limestone/5 px-2 sm:px-4 -mx-2 sm:-mx-4"
+            className="group py-6 lg:py-7 grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8 items-baseline transition-colors duration-200 hover:bg-limestone/5 px-2 sm:px-4 -mx-2 sm:-mx-4"
           >
             {/* Index / Number */}
             <div className="md:col-span-1 text-label text-limestone-200 font-display font-medium">

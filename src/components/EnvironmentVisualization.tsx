@@ -15,10 +15,10 @@ export const EnvironmentVisualization: React.FC<EnvironmentVisualizationProps> =
   return (
     <section
       id="environment-visualization"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
+      className="py-12 lg:py-16 px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Chapter Marker */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-6 mb-8 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
             <span className="text-label text-terracotta-subtle font-medium tracking-wider">

@@ -168,10 +168,26 @@
   -webkit-backface-visibility: hidden;
 }
 
+.flip-card-front {
+  position: relative;
+  transform: rotateY(0deg);
+  transition: opacity 220ms ease;
+}
+
+.flip-card-inner.is-flipped .flip-card-front {
+  opacity: 0;
+}
+
 .flip-card-back {
   position: absolute;
   inset: 0;
   transform: rotateY(180deg);
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.flip-card-inner.is-flipped .flip-card-back {
+  opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {

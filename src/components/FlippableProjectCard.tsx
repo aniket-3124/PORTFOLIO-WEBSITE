@@ -56,7 +56,7 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
         {/* FRONT FACE — Apple Liquid Glass */}
         <div
           aria-hidden={isFlipped}
-          className={`flip-card-face ${isFlipped ? 'pointer-events-none select-none' : ''}`}
+          className={`flip-card-face flip-card-front ${isFlipped ? 'pointer-events-none select-none' : ''}`}
         >
           <button
             ref={frontBtnRef}
@@ -123,7 +123,7 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
                       </h3>
                     </div>
                     <div className="lg:col-span-5 space-y-2">
-                      <p className="text-body text-limestone-200 leading-relaxed line-clamp-2">
+                      <p className="text-body text-limestone-200 leading-relaxed">
                         {item.description}
                       </p>
                       <div className="text-xs font-sans text-limestone-200">
@@ -182,69 +182,108 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
         {/* BACK FACE — Apple Liquid Glass */}
         <div
           aria-hidden={!isFlipped}
-          className={`flip-card-face flip-card-back liquid-glass text-limestone rounded-[24px] flex flex-col justify-between overflow-y-auto ${
-            isHero ? 'p-6 sm:p-8 lg:p-10' : isCompact ? 'p-4 sm:p-5' : 'p-5 sm:p-6'
-          } ${isFlipped ? 'pointer-events-auto' : 'pointer-events-none select-none'}`}
+          className={`flip-card-face flip-card-back ${
+            isFlipped ? 'pointer-events-auto' : 'pointer-events-none select-none'
+          }`}
         >
+          <div
+            className={`liquid-glass text-limestone rounded-[24px] w-full h-full flex flex-col justify-between overflow-y-auto ${
+              isHero ? 'p-6 sm:p-8 lg:p-10' : isCompact ? 'p-4 sm:p-5' : 'p-5 sm:p-6'
+            }`}
+          >
           {/* Back Header with Close Option */}
-          <div className="space-y-4">
-            <div className="flex items-start justify-between gap-3 pb-3 border-b border-limestone/20">
-              <div>
-                <span className="text-label text-terracotta-subtle font-medium block">
-                  {item.itemNumber} // {item.category}
-                </span>
-                <span className="font-mono text-xs text-limestone-200 mt-0.5 block">
-                  Year: {item.year}
-                </span>
-              </div>
-
-              {/* Explicit Close Option on Card Back (44x44px touch target) */}
-              <button
-                ref={closeBtnRef}
-                type="button"
-                tabIndex={isFlipped ? 0 : -1}
-                onClick={handleFlipToFront}
-                aria-label={`Close ${item.title} details and return to card front`}
-                className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-4 gap-1.5 liquid-glass-btn text-limestone rounded-full text-xs font-sans font-medium uppercase tracking-wider shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
-              >
-                <X size={15} aria-hidden="true" />
-                <span>Close</span>
-              </button>
+          <div className="flex items-start justify-between gap-3 pb-3 border-b border-limestone/20">
+            <div>
+              <span className="text-label text-terracotta-subtle font-medium block">
+                {item.itemNumber} // {item.category}
+              </span>
+              <span className="font-mono text-xs text-limestone-200 mt-0.5 block">
+                Year: {item.year}
+              </span>
             </div>
 
-            {/* Full Readable Card Back Details */}
-            <div className="space-y-3">
-              <h4
-                className={`font-display font-bold text-limestone tracking-tight ${
-                  isHero ? 'text-2xl lg:text-3xl' : isCompact ? 'text-lg' : 'text-xl lg:text-2xl'
-                }`}
-              >
-                {item.title}
-              </h4>
+            {/* Explicit Close Option on Card Back (44x44px touch target) */}
+            <button
+              ref={closeBtnRef}
+              type="button"
+              tabIndex={isFlipped ? 0 : -1}
+              onClick={handleFlipToFront}
+              aria-label={`Close ${item.title} details and return to card front`}
+              className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] px-4 gap-1.5 liquid-glass-btn text-limestone rounded-full text-xs font-sans font-medium uppercase tracking-wider shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-limestone"
+            >
+              <X size={15} aria-hidden="true" />
+              <span>Close</span>
+            </button>
+          </div>
 
-              <p
-                className={`font-sans text-limestone-200 leading-relaxed ${
-                  isCompact ? 'text-xs sm:text-sm' : 'text-sm sm:text-base'
-                }`}
-              >
-                {item.description}
-              </p>
-
-              <div className="pt-2 space-y-2 text-xs font-sans">
-                <div>
-                  <span className="text-label text-terracotta-subtle block mb-0.5">
-                    Role & Tools
-                  </span>
-                  <span className="text-limestone font-medium">{item.role}</span>
+          {/* Full Readable Card Back Details */}
+          <div className="my-auto py-4">
+            {isHero ? (
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+                <div className="lg:col-span-5 aspect-[16/10] overflow-hidden rounded-[14px] border border-limestone/20 bg-charcoal/40">
+                  <img
+                    src={item.image}
+                    alt={item.alt}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-
-                {item.isMockImage && (
-                  <div className="pt-2 text-[11px] text-limestone-200 border-t border-limestone/15">
-                    Visual status: Temporary abstract placeholder (Tile {item.itemNumber}). Ready for Aniket’s high-resolution render.
+                <div className="lg:col-span-7 space-y-4">
+                  <h4 className="font-display font-bold text-limestone tracking-tight text-2xl lg:text-3xl">
+                    {item.title}
+                  </h4>
+                  <p className="font-sans text-limestone-200 leading-relaxed text-sm sm:text-base">
+                    {item.description}
+                  </p>
+                  <div className="grid grid-cols-2 gap-4 pt-2 border-t border-limestone/15 text-xs font-sans">
+                    <div>
+                      <span className="text-label text-terracotta-subtle block mb-0.5">
+                        Role &amp; Tools
+                      </span>
+                      <span className="text-limestone font-medium">{item.role}</span>
+                    </div>
+                    <div>
+                      <span className="text-label text-terracotta-subtle block mb-0.5">
+                        Category
+                      </span>
+                      <span className="text-limestone font-medium">{item.category}</span>
+                    </div>
                   </div>
-                )}
+                </div>
               </div>
-            </div>
+            ) : (
+              <div className="space-y-3">
+                <h4
+                  className={`font-display font-bold text-limestone tracking-tight ${
+                    isCompact ? 'text-lg' : 'text-xl lg:text-2xl'
+                  }`}
+                >
+                  {item.title}
+                </h4>
+
+                <p
+                  className={`font-sans text-limestone-200 leading-relaxed ${
+                    isCompact ? 'text-xs sm:text-sm' : 'text-sm sm:text-base'
+                  }`}
+                >
+                  {item.description}
+                </p>
+
+                <div className="pt-2 space-y-2 text-xs font-sans">
+                  <div>
+                    <span className="text-label text-terracotta-subtle block mb-0.5">
+                      Role &amp; Tools
+                    </span>
+                    <span className="text-limestone font-medium">{item.role}</span>
+                  </div>
+
+                  {item.isMockImage && (
+                    <div className="pt-2 text-[11px] text-limestone-200 border-t border-limestone/15">
+                      Visual status: Temporary abstract placeholder (Tile {item.itemNumber}). Ready for Aniket’s high-resolution render.
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Back Footer Actions */}
@@ -277,6 +316,7 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
                 <ArrowUpRight size={13} aria-hidden="true" />
               </a>
             )}
+          </div>
           </div>
         </div>
       </div>

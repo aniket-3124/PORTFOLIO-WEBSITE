@@ -7,7 +7,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="liquid-glass-subtle border-x-0 border-b-0 border-t border-limestone/20 text-limestone pt-20 pb-16 px-5 sm:px-8 lg:px-[60px]">
+    <footer className="liquid-glass-subtle border-x-0 border-b-0 border-t border-limestone/20 text-limestone pt-14 pb-12 px-5 sm:px-8 lg:px-[60px]">
       <div className="max-w-[1320px] mx-auto">
         {/* Top Tier: Monograph Identification & Back to Top */}
         <div className="flex flex-col md:flex-row md:items-baseline justify-between pb-16 border-b border-charcoal-light/40 gap-8">

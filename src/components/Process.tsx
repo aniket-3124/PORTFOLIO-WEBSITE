@@ -50,10 +50,10 @@ export const Process: React.FC = () => {
   return (
     <section
       id="process"
-      className="py-[120px] lg:py-[160px] px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
+      className="py-12 lg:py-16 px-5 sm:px-8 lg:px-[60px] max-w-[1320px] mx-auto border-t border-limestone/20"
     >
       {/* Chapter Marker */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between pb-8 mb-12 border-b border-limestone/20 gap-6">
+      <div className="flex flex-col md:flex-row md:items-end justify-between pb-6 mb-8 border-b border-limestone/20 gap-6">
         <div>
           <div className="flex items-center space-x-3 mb-2">
             <span className="text-label text-terracotta-subtle font-medium tracking-wider">
@@ -78,7 +78,7 @@ export const Process: React.FC = () => {
         {steps.map((step) => (
           <div
             key={step.number}
-            className="group py-8 lg:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8 items-start transition-colors duration-200 hover:bg-limestone/5 px-2 sm:px-4 -mx-2 sm:-mx-4"
+            className="group py-6 lg:py-7 grid grid-cols-1 md:grid-cols-12 gap-4 lg:gap-8 items-start transition-colors duration-200 hover:bg-limestone/5 px-2 sm:px-4 -mx-2 sm:-mx-4"
           >
             {/* Number Marker */}
             <div className="md:col-span-2 flex items-baseline space-x-3">
