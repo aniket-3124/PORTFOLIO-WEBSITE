@@ -1,5 +1,5 @@
-import React, { useEffect, useRef } from 'react';
-import { X, ArrowUpRight, AlertCircle } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { X, ArrowUpRight, AlertCircle, ChevronLeft, ChevronRight } from 'lucide-react';
 import { PortfolioItem } from '../data/portfolioData';
 
 interface ProjectModalProps {
@@ -10,11 +10,22 @@ interface ProjectModalProps {
 export const ProjectModal: React.FC<ProjectModalProps> = ({ item, onClose }) => {
   const modalRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    setActiveSlide(0);
+  }, [item]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         onClose();
+      } else if (item?.images && item.images.length > 1) {
+        if (e.key === 'ArrowLeft') {
+          setActiveSlide((prev) => (prev - 1 + item.images!.length) % item.images!.length);
+        } else if (e.key === 'ArrowRight') {
+          setActiveSlide((prev) => (prev + 1) % item.images!.length);
+        }
       }
     };
 
@@ -31,6 +42,13 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ item, onClose }) => 
   }, [item, onClose]);
 
   if (!item) return null;
+
+  const slides =
+    item.images && item.images.length > 0
+      ? item.images
+      : [{ src: item.image, alt: item.alt }];
+  const hasCarousel = slides.length > 1;
+  const currentSlide = slides[activeSlide] || slides[0];
 
   return (
     <div
@@ -68,13 +86,56 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ item, onClose }) => 
           {item.title}
         </h3>
 
-        {/* Image Container */}
+        {/* Image / Carousel Container */}
         <div className="relative aspect-[16/10] overflow-hidden bg-charcoal/40 rounded-[18px] border border-limestone/20 mb-6">
           <img
-            src={item.image}
-            alt={item.alt}
+            src={currentSlide.src}
+            alt={currentSlide.alt}
             className="w-full h-full object-cover"
           />
+
+          {hasCarousel && (
+            <>
+              <span className="absolute top-3 left-3 liquid-glass-pill text-limestone text-xs font-mono px-3 py-1 rounded-full">
+                {currentSlide.label ? `${currentSlide.label} • ` : ''}
+                {activeSlide + 1} / {slides.length}
+              </span>
+
+              <button
+                type="button"
+                onClick={() => setActiveSlide((prev) => (prev - 1 + slides.length) % slides.length)}
+                aria-label="Previous image"
+                className="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full liquid-glass-btn text-limestone flex items-center justify-center"
+              >
+                <ChevronLeft size={20} />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setActiveSlide((prev) => (prev + 1) % slides.length)}
+                aria-label="Next image"
+                className="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full liquid-glass-btn text-limestone flex items-center justify-center"
+              >
+                <ChevronRight size={20} />
+              </button>
+
+              <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center space-x-2 liquid-glass-pill px-3 py-1.5 rounded-full">
+                {slides.map((slide, idx) => (
+                  <button
+                    key={slide.src}
+                    type="button"
+                    aria-label={`View slide ${idx + 1}`}
+                    onClick={() => setActiveSlide(idx)}
+                    className={`h-2 rounded-full transition-all duration-200 ${
+                      idx === activeSlide
+                        ? 'w-5 bg-terracotta-subtle'
+                        : 'w-2 bg-limestone/45 hover:bg-limestone/80'
+                    }`}
+                  />
+                ))}
+              </div>
+            </>
+          )}
 
           {item.isMockImage && (
             <div className="absolute bottom-3 left-3 right-3 liquid-glass-pill text-limestone p-2.5 rounded-[12px] text-xs font-sans flex items-center space-x-2">

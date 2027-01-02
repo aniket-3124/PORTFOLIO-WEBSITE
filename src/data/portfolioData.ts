@@ -1,3 +1,9 @@
+export interface PortfolioImage {
+  src: string;
+  alt: string;
+  label?: string;
+}
+
 export interface PortfolioItem {
   id: string;
   itemNumber: string;
@@ -8,6 +14,7 @@ export interface PortfolioItem {
   description: string;
   image: string;
   alt: string;
+  images?: PortfolioImage[];
   href?: string;
   section: 'featured-1' | 'featured-2' | 'miscellaneous' | 'environment';
   aspectRatioClass?: string;
@@ -33,14 +40,36 @@ export const portfolioData: PortfolioItem[] = [
   {
     id: 'work-02',
     itemNumber: '02',
-    title: 'Banquet Event Hall — Perspective',
+    title: 'Banquet Event Hall',
     category: 'Event Visualization',
     role: '3ds Max & V-Ray Renderer',
     year: '2026',
     description:
-      'Perspective view of a grand banquet hall featuring draped ceiling fabric, cascading pendant globes, marble flooring, red floral table settings, and a timber-slatted stage with geometric lighting.',
+      'Four-angle visualization of a grand banquet hall featuring draped ceiling fabric, cascading globe chandeliers, marble flooring, red floral table settings, and a warm timber-slatted stage.',
     image: '/renders/event-1.3.png',
     alt: 'Perspective 3D render of banquet event hall with draped ceiling, pendant lights, marble stage, and dining tables created in 3ds Max and V-Ray',
+    images: [
+      {
+        src: '/renders/event-1.3.png',
+        alt: 'Perspective 3D render of banquet event hall with draped ceiling, pendant lights, marble stage, and dining tables',
+        label: 'Perspective Overview',
+      },
+      {
+        src: '/renders/event-1.5.png',
+        alt: 'Symmetrical central-aisle 3D render of banquet event hall showing the backlit slat stage and chandelier array',
+        label: 'Central Aisle View',
+      },
+      {
+        src: '/renders/event-1.6.jpg',
+        alt: 'Close-up 3D render of banquet dining table place settings, glassware, silverware, and floral centerpieces',
+        label: 'Table Setting Detail',
+      },
+      {
+        src: '/renders/event-1.7.jpg',
+        alt: 'Wide corner 3D render of banquet event hall showcasing ceiling drapes, suspended globe lighting, and full seating layout',
+        label: 'Wide Corner View',
+      },
+    ],
     section: 'featured-1',
     aspectRatioClass: 'aspect-[16/9]',
     isMockImage: false,
@@ -48,21 +77,6 @@ export const portfolioData: PortfolioItem[] = [
   {
     id: 'work-03',
     itemNumber: '03',
-    title: 'Banquet Event Hall — Central Aisle',
-    category: 'Event Visualization',
-    role: '3ds Max & V-Ray Renderer',
-    year: '2026',
-    description:
-      'Symmetrical central-aisle composition showcasing the warm backlit slat stage, suspended globe chandelier array, draped wall panels, sconces, and balanced banquet seating.',
-    image: '/renders/event-1.5.png',
-    alt: 'Symmetrical central-aisle 3D render of banquet event hall with stage, draped ceiling, pendant array, and floral tables created in 3ds Max and V-Ray',
-    section: 'featured-1',
-    aspectRatioClass: 'aspect-[16/9]',
-    isMockImage: false,
-  },
-  {
-    id: 'work-04',
-    itemNumber: '04',
     title: 'Contemporary Lounge Interior',
     category: 'Interior Visualization',
     role: '3ds Max, V-Ray & Material Shading',
@@ -76,8 +90,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-05',
-    itemNumber: '05',
+    id: 'work-04',
+    itemNumber: '04',
     title: '3D Cutaway Floor Plan Study',
     category: 'Floor Plan to 3D',
     role: 'AutoCAD to 3ds Max & Daylight Simulation',
@@ -91,8 +105,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-06',
-    itemNumber: '06',
+    id: 'work-05',
+    itemNumber: '05',
     title: '3D Cutaway Floor Plan — Perspective',
     category: 'Floor Plan to 3D',
     role: 'AutoCAD to 3ds Max & Daylight Simulation',
@@ -106,8 +120,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-07',
-    itemNumber: '07',
+    id: 'work-06',
+    itemNumber: '06',
     title: 'Textured Stone Lounge Interior',
     category: 'Interior Visualization',
     role: '3ds Max, V-Ray & Material Shading',
@@ -121,8 +135,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-08',
-    itemNumber: '08',
+    id: 'work-07',
+    itemNumber: '07',
     title: 'Executive Reception — Angled View',
     category: 'Commercial Interior',
     role: '3ds Max, V-Ray & Interior Design',
@@ -136,8 +150,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-09',
-    itemNumber: '09',
+    id: 'work-08',
+    itemNumber: '08',
     title: 'Executive Reception — Front View',
     category: 'Commercial Interior',
     role: '3ds Max, V-Ray & Interior Design',
@@ -151,8 +165,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-10',
-    itemNumber: '10',
+    id: 'work-09',
+    itemNumber: '09',
     title: 'Modular Event Stage — Perspective',
     category: 'Event Visualization',
     role: '3ds Max & V-Ray Renderer',
@@ -166,8 +180,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-11',
-    itemNumber: '11',
+    id: 'work-10',
+    itemNumber: '10',
     title: 'Modular Event Stage — Top View',
     category: 'Event Visualization',
     role: '3ds Max & V-Ray Renderer',
@@ -181,8 +195,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-12',
-    itemNumber: '12',
+    id: 'work-11',
+    itemNumber: '11',
     title: 'Exhibition Kiosk Booth',
     category: 'Exhibition Design',
     role: '3ds Max & V-Ray Renderer',
@@ -196,8 +210,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-13',
-    itemNumber: '13',
+    id: 'work-12',
+    itemNumber: '12',
     title: 'Rooftop Swimming Pool Study',
     category: 'Exterior Visualization',
     role: '3ds Max, V-Ray & Architectural Modeling',
@@ -211,8 +225,8 @@ export const portfolioData: PortfolioItem[] = [
     isMockImage: false,
   },
   {
-    id: 'work-14',
-    itemNumber: '14',
+    id: 'work-13',
+    itemNumber: '13',
     title: 'Misty Lakeside Forest & Cabin',
     category: 'Environment Visualization',
     role: '3D Environment, Foliage Scattering & Atmospheric Fog',

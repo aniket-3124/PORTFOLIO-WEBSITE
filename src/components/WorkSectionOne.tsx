@@ -37,10 +37,11 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
       </div>
 
       {/* Editorial Rhythm:
-          1st: Modern Two-Story Villa
-          2nd & 3rd: Banquet Event Hall (both side by side)
-          4th: Contemporary Lounge Interior
-          5th: 3D Cutaway Floor Plan Study */}
+          01: Modern Two-Story Villa
+          02: Banquet Event Hall (4-Image Carousel Card)
+          03: Contemporary Lounge Interior
+          04: 3D Cutaway Floor Plan Study
+          05–12: Additional Featured Studies */}
       <div className="space-y-8 lg:space-y-10">
         {items[0] && (
           <FlippableProjectCard
@@ -51,19 +52,22 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
           />
         )}
 
-        {items[1] && items[2] && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start">
-            <FlippableProjectCard
-              item={items[1]}
-              onInspectModal={onSelectProject}
-              imageAspectClass="aspect-[16/9]"
-            />
-            <FlippableProjectCard
-              item={items[2]}
-              onInspectModal={onSelectProject}
-              imageAspectClass="aspect-[16/9]"
-            />
-          </div>
+        {items[1] && (
+          <FlippableProjectCard
+            item={items[1]}
+            onInspectModal={onSelectProject}
+            variant="hero"
+            imageAspectClass="aspect-[16/9]"
+          />
+        )}
+
+        {items[2] && (
+          <FlippableProjectCard
+            item={items[2]}
+            onInspectModal={onSelectProject}
+            variant="hero"
+            imageAspectClass="aspect-[16/9]"
+          />
         )}
 
         {items[3] && (
@@ -75,19 +79,10 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
           />
         )}
 
-        {items[4] && (
-          <FlippableProjectCard
-            item={items[4]}
-            onInspectModal={onSelectProject}
-            variant="hero"
-            imageAspectClass="aspect-[16/9]"
-          />
-        )}
-
-        {/* Additional Featured Studies (06–13) — Paired Side by Side */}
-        {items.slice(5).length > 0 && (
+        {/* Additional Featured Studies (05–12) — Paired Side by Side */}
+        {items.slice(4).length > 0 && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start">
-            {items.slice(5).map((item) => (
+            {items.slice(4).map((item) => (
               <FlippableProjectCard
                 key={item.id}
                 item={item}
