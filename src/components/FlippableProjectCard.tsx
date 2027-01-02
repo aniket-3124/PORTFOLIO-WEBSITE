@@ -127,7 +127,7 @@ export const FlippableProjectCard: React.FC<FlippableProjectCardProps> = ({
                         {item.description}
                       </p>
                       <div className="text-xs font-sans text-limestone-200">
-                        Technical Discipline: {item.role}
+                        {item.role}
                       </div>
                     </div>
                   </div>

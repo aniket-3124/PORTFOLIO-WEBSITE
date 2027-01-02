@@ -36,26 +36,13 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
         </div>
       </div>
 
-      {/* Editorial Rhythm */}
-      <div className="space-y-16 lg:space-y-24">
-        {items.length >= 2 && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            <FlippableProjectCard
-              item={items[0]}
-              onInspectModal={onSelectProject}
-              imageAspectClass="aspect-[16/10]"
-              className="lg:col-span-7"
-            />
-            <FlippableProjectCard
-              item={items[1]}
-              onInspectModal={onSelectProject}
-              imageAspectClass="aspect-[16/10]"
-              className="lg:col-span-5"
-            />
-          </div>
-        )}
-
-        {items.length === 1 && (
+      {/* Editorial Rhythm:
+          1st: Modern Two-Story Villa
+          2nd & 3rd: Banquet Event Hall (both side by side)
+          4th: Contemporary Lounge Interior
+          5th: 3D Cutaway Floor Plan Study */}
+      <div className="space-y-12 lg:space-y-16">
+        {items[0] && (
           <FlippableProjectCard
             item={items[0]}
             onInspectModal={onSelectProject}
@@ -64,29 +51,50 @@ export const WorkSectionOne: React.FC<WorkSectionOneProps> = ({ onSelectProject 
           />
         )}
 
-        {items.length === 3 && (
+        {items[1] && items[2] && (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start">
+            <FlippableProjectCard
+              item={items[1]}
+              onInspectModal={onSelectProject}
+              imageAspectClass="aspect-[16/9]"
+            />
+            <FlippableProjectCard
+              item={items[2]}
+              onInspectModal={onSelectProject}
+              imageAspectClass="aspect-[16/9]"
+            />
+          </div>
+        )}
+
+        {items[3] && (
           <FlippableProjectCard
-            item={items[2]}
+            item={items[3]}
             onInspectModal={onSelectProject}
             variant="hero"
             imageAspectClass="aspect-[16/9]"
           />
         )}
 
-        {items.length >= 4 && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            <FlippableProjectCard
-              item={items[2]}
-              onInspectModal={onSelectProject}
-              imageAspectClass="aspect-[4/3]"
-              className="lg:col-span-5"
-            />
-            <FlippableProjectCard
-              item={items[3]}
-              onInspectModal={onSelectProject}
-              imageAspectClass="aspect-[16/9]"
-              className="lg:col-span-7"
-            />
+        {items[4] && (
+          <FlippableProjectCard
+            item={items[4]}
+            onInspectModal={onSelectProject}
+            variant="hero"
+            imageAspectClass="aspect-[16/9]"
+          />
+        )}
+
+        {/* Additional Featured Studies (06–13) — Paired Side by Side */}
+        {items.slice(5).length > 0 && (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start">
+            {items.slice(5).map((item) => (
+              <FlippableProjectCard
+                key={item.id}
+                item={item}
+                onInspectModal={onSelectProject}
+                imageAspectClass="aspect-[16/9]"
+              />
+            ))}
           </div>
         )}
       </div>
