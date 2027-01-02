@@ -1,4 +1,6 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import Lenis from 'lenis';
+import 'lenis/dist/lenis.css';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { WorkSectionOne } from './components/WorkSectionOne';
@@ -17,6 +19,39 @@ import { PortfolioItem } from './data/portfolioData';
 export function App() {
   const [activeSection, setActiveSection] = useState('home');
   const [selectedProject, setSelectedProject] = useState<PortfolioItem | null>(null);
+  const lenisRef = useRef<Lenis | null>(null);
+
+  // Smooth scrolling via Lenis (respects prefers-reduced-motion & pauses inside modals)
+  useEffect(() => {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion) return;
+
+    const lenis = new Lenis({
+      autoRaf: true,
+      lerp: 0.085,
+      smoothWheel: true,
+      wheelMultiplier: 0.95,
+      anchors: {
+        offset: -76,
+      },
+      prevent: (node) => node.closest('[role="dialog"]') !== null,
+    });
+
+    lenisRef.current = lenis;
+
+    return () => {
+      lenis.destroy();
+      lenisRef.current = null;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (selectedProject) {
+      lenisRef.current?.stop();
+    } else {
+      lenisRef.current?.start();
+    }
+  }, [selectedProject]);
 
   useEffect(() => {
     const handleScroll = () => {

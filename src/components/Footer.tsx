@@ -2,10 +2,6 @@ import React from 'react';
 import { ArrowUp } from 'lucide-react';
 
 export const Footer: React.FC = () => {
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
   return (
     <footer className="liquid-glass-subtle border-x-0 border-b-0 border-t border-limestone/20 text-limestone pt-14 pb-12 px-5 sm:px-8 lg:px-[60px]">
       <div className="max-w-[1320px] mx-auto">
@@ -23,15 +19,14 @@ export const Footer: React.FC = () => {
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={scrollToTop}
+          <a
+            href="#home"
             className="self-start md:self-auto inline-flex items-center space-x-2 text-xs font-sans uppercase tracking-wider text-limestone-300 hover:text-limestone transition-colors duration-200 py-2 border-b border-transparent hover:border-limestone"
             aria-label="Scroll back to top of page"
           >
             <span>Return to Top</span>
             <ArrowUp size={14} aria-hidden="true" />
-          </button>
+          </a>
         </div>
 
         {/* Middle Tier: Editorial Contact Grid */}
